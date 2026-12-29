@@ -1,0 +1,8 @@
+varian,LinearSVC,LogReg
+A. UTS,0.477,0.472
+B. UTS tanpa 'dana',0.476,0.475
+C. + kamus,0.471,0.472
+D. + stopword dulu,0.476,0.472
+E. + emoji,0.478,0.474
+F. C+D+E,0.474,0.477
+G. C+D+E tanpa 'dana',0.475,0.484

@@ -1,0 +1,35 @@
+{
+  "versi": "v2",
+  "seed": 42,
+  "preprocessing": {
+    "kamus_tambahan": true,
+    "stopword_dulu": true,
+    "emoji_token": true,
+    "hapus_dana": true,
+    "kamus_ekstra": {}
+  },
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "lowercase": false,
+    "token_pattern": "(?u)\\b\\w+\\b",
+    "min_df": 2,
+    "jumlah_fitur": 682
+  },
+  "ambang_yakin": 0.38,
+  "pustaka": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "joblib": "1.6.0"
+  },
+  "model": "LogReg",
+  "C": 0.3,
+  "val_macro_f1": 0.4923,
+  "data_latih": "train UTS (370) + 15 umpan balik simulasi, bobot 1"
+}

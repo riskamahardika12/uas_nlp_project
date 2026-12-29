@@ -1,0 +1,5 @@
+versi,split,n,macro_f1,akurasi,precision_negatif,recall_negatif,f1_negatif,precision_netral,recall_netral,f1_netral,precision_positif,recall_positif,f1_positif
+LogReg,validation,74,0.4907,0.527,0.5641,0.6875,0.6197,0.4545,0.2174,0.2941,0.5,0.6316,0.5581
+LinearSVC,validation,74,0.4241,0.4595,0.5,0.5938,0.5429,0.25,0.1304,0.1714,0.5,0.6316,0.5581
+v1 LogReg,test,72,0.6558,0.6528,0.6562,0.7,0.6774,0.5217,0.5455,0.5333,0.8235,0.7,0.7568
+Kelas terbanyak,test,72,0.156,0.3056,0.0,0.0,0.0,0.3056,1.0,0.4681,0.0,0.0,0.0

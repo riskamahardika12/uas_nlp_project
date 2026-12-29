@@ -1,0 +1,9 @@
+versi,data,n,benar,macro_f1
+v1,umpan balik (ikut dilatih di v2),15,8,0.5
+v1,cek akhir (tidak dilatih),15,7,0.4498
+v1,validation,74,39,0.4907
+v1,test (cek regresi),72,47,0.6558
+v2,umpan balik (ikut dilatih di v2),15,14,0.9327
+v2,cek akhir (tidak dilatih),15,12,0.8054
+v2,validation,74,39,0.4923
+v2,test (cek regresi),72,48,0.6698

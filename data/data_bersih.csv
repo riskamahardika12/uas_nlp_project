@@ -1,0 +1,517 @@
+id,text_clean,label,label_id,split
+a06877b15d18,semoga nerakamu paling dalam sungguh penipu uang saya hilang mau verifikasi data tidak_bisa juga aplikasi penipu kembalikan uang hasil kerja keras saya emojinegatif,negatif,0,train
+ce50a3b0aece,sering banget gangguan tiap mau kirim uang tidak_jelas,negatif,0,train
+affa715fbbd5,sampai kapan nautin debit tidak_bisa parah,negatif,0,train
+f2f71774a98c,uninstall padahal smartpay sudah nonaktifkan tetap saja membayar tanpa_konfirmasi aplikasi merugikan,negatif,0,train
+7bd461e21284,saldo saya terpotong otimatis sudah 2x bagaimana,negatif,0,val
+791ec233b80f,tidak_muncul cicil padahal transaksi sudah nominal,negatif,0,train
+c54fc1554f94,saya tidak_bisa menggunakan cicilan padahal sudah mencukupi umur tidak_mempunyai hutang tiap hari keluar masuk uang saya sudah nominal tiap bulan tapi belum_bisa mendapatkan cicilan,negatif,0,train
+a96659623370,sangat kecewa karena atas cicil saya tidak_bisa,negatif,0,train
+61a828485ef3,sekarang pakai sering keluar sendiri,negatif,0,train
+6d7cdf9daca9,banyak maling cs juga tidak_guna,negatif,0,train
+bb61713a6f37,fitur semakin sulit bikin malas makainya,negatif,0,train
+f8f95be533db,sudah login terkadang keluar sendiri,negatif,0,train
+0b52b3a86e7a,transfer qris semakin sering tidak_bisa,negatif,0,train
+6b0523c0fa92,tidak_mau memperoses saldo hilang aplikasi maling tidak_pernah bantu masalah tanggapan,negatif,0,test
+128a7d366224,kenapa sekarang aplikasi uang transferan pihak lain rek pribadi sering tidak_masuk ya apalagi nilainya besar diatas nominal tolong penjelasannya,negatif,0,val
+5be81c34c618,iklan lu ganggu banget,negatif,0,train
+980895614de5,buruk sekali tiba tiba uang potong aku harap kalian berfikir lagi kalau mau aplikasi,negatif,0,val
+48c08f519db1,transaksi sering tagihan tidak_ada masih tidak_bisa make cicil orang lain saja ada pinjol aplikasi selain bisa aku masa tidak_bisa sudah nungguin lama minjam kan dibayar tidak_gratis juga hadeh,negatif,0,train
+72c14aa03dcc,tidak_jelas bego,negatif,0,train
+f02b51f43e46,aplikasi tidak_jelas duit saya entah transfer kemna jangan_download aplikasi duit saya ilang,negatif,0,train
+c3f9943455e4,saya isi pulsa isinya proses terus menerus ajuin refund juga tidak_bisa asisten juga bot tidak_ada manusia kalian semua balik gopay saja,negatif,0,train
+5a8c59b9f648,cicil sering gunakan bukan_bertambah limitnya malah kurangin dasar babi,negatif,0,train
+bac636b32ec8,aplikasi kurang aman saldonya tiba tiba hilang sementara kita tidak_melakukan transaksi apapun,negatif,0,train
+385a40d85e4e,kenapa saldo bisnis saya terpending biasanya bisa langsung tarik jadi saldo,negatif,0,val
+f37651e98a60,qris saya bermasalah tidak_ada bantuan jelas pihak team service sudah mengabari kalau qris saya sudah siap tetapi saat saya ingin mencetak saya dapat malah fitur belum_bisa akses mohon tunggu sampai akun bisnis mu aktif padahal saya sudah verifikasi system bahkan sudah diterima tapi qris saya malah tidak_bisa cetak saya sudah meminta bantuan diana tetapi saat ingin mengupload file malah error tidak_bisa mengupload pelayanan buruk,negatif,0,train
+d6207b4224f4,kenapa saldo kirim saya ilang ya kan sudah ada notif berhasil mna bner lagi nomernya juga,negatif,0,train
+ee7ae0976ced,parah banget aplikasi kita tidak_pakai cicil tapi uang kita tbtb potong aplikasi tidak_bisa kembalikan uang kita kecewa banget,negatif,0,test
+dd97a5dc030f,kenapa aktivitas tidak_bisa buka terus kalau transfer ewallet juga gitu kesel,negatif,0,train
+565ebecda6c2,sekarang buat bukti transfer loading terus,negatif,0,train
+8b4ecc1c0e37,saya sudah melunasi instan tanpa_terlambat tapi kenapa saat saya mau menggunakannya lagi tidak_dapat mencairkannya apakah karena sekarang sudah diambil alih ada kami maaf saya sangat kecewa mengunakan selama tidak_pernah ada kendala,negatif,0,train
+4a63f8b3bbd9,sampai ulasan terbit mungkin saya tidak_akan lagi menggunakan aplikasinya lambat banget saldo saya hilang meski bukan_termasuk jumlah besar tapi jika sudah hilang berarti aplikasinya sudah tidak_aman lagi digunakan mau cek data transaksi malah tidak_bisa loading terus malah tidak_bisa dipakai transfer ewallet lagi pernah juga tidak_bisa dipakai transfer rekening bank baru hanya rekening bank pernah digunakan mending pindah aplikasi lebih bagus bye,negatif,0,val
+f62d3fe0c6bd,aku sudah update kok malahan tidak_bisa beli paket data a,negatif,0,val
+ba4126b926b6,hampir angka tahun limit mentok nominal kapan naik mending pindah saja dah,negatif,0,train
+c2fabc337061,dua kali kejadian terpotong transaksi melolo short d padahal cek semua akun tidak_ada history pembayaran maupun tagihan goggle tidak_ada langganan padahal juga sudah beli proteksi menu diana malah tidak_membantu respon buruk,negatif,0,train
+01609920297b,tidak_bisa aktipin cicilan,negatif,0,train
+af99a1caae15,bikin aplikasi tolol muka lo saja sini saya jual setiap hapus mau masup lagi harus pripikasi wajah,negatif,0,train
+415e92f3da93,mau bayar listrik jaringan tidak_bisa aneh uang masuk bisa,negatif,0,train
+850d7bae0905,duit saya ambil gugel play tanpa_konfirmasi saya banyak jugak curhatan kawan kalau mereka pernah mengalami,negatif,0,train
+5ec93d9fe306,mohon perbaiki cicil saldo dibekukan sementara,negatif,0,train
+4eea46d56169,susah sekali verifikasi wajahnya sampai haris berkali kali,negatif,0,train
+1b471ea2e6b6,min sistem lagi bermasalah tadi saya jam angka dapet voucher emas danapoly sudah tuker diamond berkurang voucher tidak_masuk tadi jam angka saya tuker saldo nominal diamond danapoly sama diamond berkurang saldo dananya tidak_masuk bagaimana min koh makin tidak_jelas sistemnya bagaimana,negatif,0,train
+d730ea92dbce,keamanan konsumen tidak_dijaga uang saya hilang terpotong tiktok coin recharge tanpa_ada notifikasi lagisaat proses transfer kenapa pihak tidak_bisa mencegah scam seperti ada kerjasama semua murni kesalahan kalian tidak_ada konfirmasi kembali saat terjadinya transaksi langsung seperti,negatif,0,test
+7f3dcaf6473a,kalau bisa kasih rating angka angka bintang sudah saya kasih masa make aplikasi bertahun tahun tidak_bisa aktifkan cicil sudah diaktifkan mulai angka masih disuruh nunggu terus waktu chat layanannya malah pelayanan buruk tidak_responsif banget aplikasi saran aku perbaiki dulu sistem kalian lalu cara kalian melayani customer juga ya,negatif,0,val
+0a3524d7ab7d,fitur my bill sering narik otomatis sendiri,negatif,0,test
+16650d10b4c0,suruh perbarui data tapi tidak_muncul kolom pembaruan data ada beberapa menu tidak_bisa dibuka,negatif,0,train
+68b8b3ad38cf,kak saya mau melaporkan saldo saya hilang kemaren nominal sekarang transaksi nominal saja hilang nominal bagaimana pihak mau bertanggungjawab,negatif,0,val
+523385c09df4,kenapa si banyak error jaringan bagus penuh selalu drama mulu kalau mau login transaksi perbaiki kemarin kek gini terus,negatif,0,train
+377981f872d9,awalnya saya nyaman pakai aplikasi karena sangat membantu saya transaksi online kenapa saat cicil sudah saya bayar malahan ada tagihan listrik baru tidak_saya lakukakan saldo saya berkurang anehnya riwayatnya tidak_ada ada lagi tagihan lain tidak_jelas saya complain cust servis malah disuruh kirim video selfi saat mengedipkan mata aplikasi saya saja tidak_jelas malahan suruh kirim video selfi,negatif,0,train
+c284c0c795ec,cicil sama bisnis ngebug layar putih update malah tidak_bisa transaksi,negatif,0,train
+14a8a35839fe,aplikasi sangat tidak_aman tiba tiba saldo saya hilang sedot otomatis sama tiktok coin recharge tidak_aman,negatif,0,train
+138f140b3e86,limit cicil sayakno bekukan emng saya telat bayar tapi saya sudah tingkatkan transaksi tetap saja tidak_bisa tolong kenapa bantuan,negatif,0,train
+c2f6b2f072d0,pkai aplikasi saya sangat senang jrg ada iklan pmbyaran lwt cepat,negatif,0,val
+2705d61da158,saya tidak_ngapain terus isi nominal malah ilang tinggal nominal taik anj,negatif,0,train
+892ae8eb273c,kocak padahal sudah nuker voucher pulsa angka angka malah kembalikan padahal saya tidak_minta dikembalikan,negatif,0,train
+b03e965828a1,tiba tiba ada tagihan cicil padahal saya tidak_pernah memakai cicil saya,negatif,0,train
+823e4d30c135,terlalu rumit kalau ada masalah tidak_aada solusi masalah cicil bekukan,negatif,0,train
+944479b81fa3,pengguna lama tidak_bisa aktivasi cicil lawak ewallet,negatif,0,test
+70c59ab5ccf5,jaringan yng kurang memadai sangat berat bertransaksi,negatif,0,val
+c4a2a2cb02d7,sangat membantu,negatif,0,train
+dfa46fbe689f,sumpah kok load lama banget padahal jaringan stabil,negatif,0,test
+497ddf84ab02,alur tidak_jelas aplikasi berat edit chatbotnya performanya buruk rage bait tidak_paham konteks,negatif,0,train
+b1f5c7455c83,sulit login error,negatif,0,train
+d40b324a3dc5,kk bantu saya masuk consenter pusat bantuan terkait,negatif,0,train
+ae504dd25aa8,jangan_pernah menggunakan aplikasi saldo tiba tiba hilang tanpa_membuka aplikasinya terus apa gunanya pin kode kalau uang bisa hilang tanpa_ada persetujuan transaksi,negatif,0,train
+325a453d207e,sering error bagaimana petbaiki mau narik saldo bisnis tidak_bisa maduk malah error mulu,negatif,0,train
+0ce286e9460d,posting,negatif,0,train
+ba574d8a40bf,kenapa saya tidak_bisa dibuka kalau buka aplikasi otomatis keluar,negatif,0,train
+2f6c0f3e8df1,apakah bisa akun hapus bisa kembali lagi,negatif,0,train
+d07c4ef321b6,tolong cara kerjanya jangan_lambat susah banget dapetin kode otp juga padahal kuota baru isi bahkan pakai wifipun sama tidak_muncul kode otpnya update cs jangan_bot tidak_berguna kalau bot diana bot tidak_berguna,negatif,0,train
+338891269204,aplikasi ewallet paling ngeleg padahal sinyal bagus tidak_bisa transaksi alasan banyak pengguna sedang transaksi,negatif,0,train
+d054e0624e94,sudah angka tahun pakai kita isi saldo gagal karena limit pihak transfer mau lihat mutasi saya cek pesan soal isi saldo saya gagal malah dilempar cs bot mengecewakan buat lain pindah gopay seabank saja sudah tidak_aman,negatif,0,test
+35028b079d49,terbaik apanya ada modus ngambelin saldo saya setiap ngisi sudah habis,negatif,0,test
+0676eaa8ef38,sediakan cicil tapi tidak_bis adi gunakan auto uninstall lagipula apa adminnya mahal tidak_layak kasih bintang,negatif,0,train
+91148a9cfaf2,tolong saya mau login akun kenapa tidak_bisa sendangkan akun saya kenapa tidak_cocok,negatif,0,test
+b437a14802a3,kurang asik akun saya tidak_bisa mengajukan cicil,negatif,0,train
+68a10d56cdcc,sangat tidak_rekomendasi cicilny tidak_bisa pakai bekukan padahal sudah tidak_punya hutang hapus data pindah ovo,negatif,0,test
+200ff5df402a,top up tidak_masuk uang hilang padahal sudah bener nomor namanya akunya,negatif,0,train
+63e06e730fc5,no whatsapp saya sudah hilang tidak_bisa login harus pakek otp sedang kan no whatsapp saya lama sudah hilang saya sudah konfirmasi lihak tidak_ada silusi bagaimana woii,negatif,0,train
+2e3763944753,kenapa saya ketika ingin mengambil uang goals tidak_bisa ambil terus,negatif,0,val
+09f5b4296e8c,setelah uninstal lalu instal ulang malah sudah tidak_mau terbuka apa,negatif,0,val
+fe2bb1421260,aplikasi kontoll aplikasi ngentott sudah angka bulan cicil saya tetap dibekukan sementara ngentott,negatif,0,train
+bc41bbfe5075,tidak_bagus banget uang aku tiba tiba langsung hilang tidak_tau kemana,negatif,0,val
+a894f1cd90e0,kenapa tidak_bisa buka padahal sudah premium,negatif,0,train
+10a5edf16958,aplikasi berat susah muncul tombol payment saat mau qris,negatif,0,test
+4bf1faa634be,kntol jaringan 4g tidak_bisa masuk benerin tuh server anjg,negatif,0,val
+f08f2f6c388b,saya terpotong secara tiba tiba tidak_ada pemberi tahuan pihak disuruh memasukan pin sandi aplikasi rusak gausah diisntsl ni aplikasi,negatif,0,train
+632e8b764d7f,bantuan,negatif,0,val
+c64b0d993cee,aplikasi sudah mulai meresahkan awal bagus ada cicil tapi sekarang sudah tidak_bisa gunakan limit bekukan padahal tidak_punya tagihan aplikasi sudah tidak_bisa bikin darurat,negatif,0,train
+5ff72b6190e3,susah buka,negatif,0,train
+b59197a18e5e,tolong update lagi sekarang mau beli token listrik pas pembayaran langsung blank hitam,negatif,0,test
+8c1f3436d54d,aplikasi sampah,negatif,0,train
+acfcb97859d9,kenapa aplikasi sekarang sering gagal setiap awaq mau kirim uang lewat qris semakin lama koq makin tidak_nyaman pakai aplikasi,negatif,0,val
+88431cfa7f0b,fitur instan cuma hiasan saja tidak_bisa ajukan gagal terus live chat juga bot ai,negatif,0,test
+3432c0c71b1f,makin parahh,negatif,0,val
+201320b29754,lambat banget tidak_tahu kenapa,negatif,0,train
+3f860a55f0db,lama,negatif,0,train
+1e0b57eed1ad,saya kecewa berat orang sebaik saya buat menggu aktif cicil padahal saya bayar tepat waktu saya juga sering jual beli apa jangan jangan_dia bagian aktif nonaktifkan cicil tidak_bisa kerja tidak_bisa nilai orang tolong perbaiki otaknya dia supaya bisa nilai orang baik kembali dllnya,negatif,0,train
+a60ee9a4972d,aplikasi masih terlalu jelek soalnya banyak orang tidak_berlangganan tetap dipotong otomatis tanpa_sepengetahuan emojinegatif,negatif,0,val
+79396f79d922,mohon bantuannya kok pas masukkin nomor akun malah suruh update padahal aplikasinya sudah versi terbaru pas ulang terus menerus malah suruh coba lagi besok tolong pihak soalnya mau transfer kebutuhan,negatif,0,train
+93a3c3675c2c,tolong istan sama cicil ku aktipkan lagi,negatif,0,train
+4ff71bfe24d3,entah bagaimana uangku hilang angka angka tampa sebab,negatif,0,train
+2a5fd2899347,cicil tidak_bisa pakai padahal sayh penguna lma,negatif,0,train
+8c145f632d99,karena aku tidak_bisa lagi makai cicil,negatif,0,test
+1fe71f723a60,skin pokemon tidak_full screen hanya atas bawah saja kayak percuma dapet skin juga kayak bego begoin,negatif,0,train
+96790028ab50,kenapa ya saya tidak_bisa buka data pulsa saya tidak_bisa membeli apaa tidak_bisa kebuka,negatif,0,train
+62d6f5f7c0fc,fitur danacicil belum_bisa diakses ajja hal pakai sudah lama,negatif,0,val
+4a02a33cce4d,apa dimana katanya saldonya kembaliin kasih nomor laporan saja tapi tidak_kembalikan tidak_ada tanggung jawabnya tidak_jelas bodoh tidak_usah download banyak masalahnya aplikasi nga setelah update malah tidak_jelas semua,negatif,0,train
+9131ce639226,cicil tidak_bisa,negatif,0,val
+b66d538452e0,banyak bug,negatif,0,val
+d158afd2f874,tolong aplikasi masa sudah versi angka angka kalau d buka mala mental,negatif,0,val
+a8a2e8fca9e0,sampai saat saya tidak_bisa menambahkan credit card kenapa,negatif,0,train
+ab67fe1d500d,sekarang sudah paya masuk akun lama otp harus gmail tapi tidak_dikirim kode,negatif,0,test
+7889fc0e6aff,punya saya tidak_ada instan belum_tersedia min,negatif,0,test
+752d91b55c7c,sering maintenance,negatif,0,train
+f21618febc04,kok aplikasi ku banyak tidak_bisa dibuka picturennya aku mau chat diana tidak_bisa tolong pulihkan,negatif,0,train
+6520df459eb3,hapus otomatis pembayaran langganan,negatif,0,test
+5e79f35bb5ea,kenapa fitur bisnisnya lambat terus padahal sinyal bagus,negatif,0,train
+b2893a78a866,terima kasih,negatif,0,train
+423941bab333,kenapa akhir tiba saldo angka ya hp harus d restart dulu baru balik lagi tidak_jelas banget chat sama diana samsek tidak_membantu,negatif,0,train
+717773fb97c2,qris susah dipakai dihp saya malu sama merchant mau bayar tidak_bisa dipakai bersyukur dapat gratis barang mau dibeli,negatif,0,train
+bb6b19461cbb,cicil tidak_bisa gunakan padahal limit saya aktif setelah bayar cicilan cicil tidak_bisa gunakan lagi,negatif,0,train
+3f2a42cbf316,baru belum_ada angka bulan pakai aplikasi masa transfer rek biaya nominal ya cepat amat naiknya angka langsung naik nominal biayanya,negatif,0,train
+e36e7fcb71cc,pakai voucher malah tidak_bisa kepake,negatif,0,train
+d546d882f9bf,jujur customer service busuk banget sudah bolak balik lapor diana cust service tapi jawabannya muter muter tidak_jelas tidak_benar benar diproses kata saya mending benerin customer service dulu dh busukk,negatif,0,test
+3624f1cac35c,jika aplikasi memberi servis baik keharusan namun jika aplikasi sering melakukan pemotongan saat transaksi sangat memberatkan,negatif,0,val
+5f5ab69707a1,sudah upgrade jadi premium tapi tetap saja tidak_bisa bikin qris malah disuruh upgrade lagi bagaimana sihh,negatif,0,train
+80abc4a5c28f,sungguh membantu tapi cicil tidak_bisa d buka,negatif,0,train
+e68157f15fdc,tolonglah padahal tidak_mau top up game lagi kenapa otomatis ketarik saldonya pepek,negatif,0,test
+70983cb90e18,tolong balik kan saya sudah terpotong tampa kompir masi saya,negatif,0,train
+0b9228a09ee0,aplikasi lambat buat transfer bank buka riwayat transaksi selalu berhenti muter loadingnya lama tertunda dipakai buka aplikasi video tetap jalan lancar jadi bukan_alasan sinyal ya karena sudah pakai kuota wifi tetap lama,negatif,0,test
+7a21b4925efe,suka error bikin deg degan,negatif,0,train
+edba189e8080,kenapa instan saya kok tidak_tersedia,negatif,0,train
+1162ceac990f,sangat aneh ada pembayaran tidak_dikenal tagihan tiba tiba ada notifikasi transaksi berhasil tidak_meminta izin apapun maksudnya bagaimana setidaknya kasih pemberitahuan bahwa saldo segini misal lalu ada tagihan mungkin perlu dibayar agar tidak_terjadi kesalahpahaman tidak_tiba tiba saja kesedot tanpa_adanya pemberitahuan pemasukan pin banyak orang pindah aplikasi lain dikarenakan hal sepele seperti perlu perhatikan lagi,negatif,0,test
+ed4f2c26cbe0,kenapa tidak_bisa gunakan aq hapus lalu aq download lagi tidak_bisa masuk padahal masih ada uangku situ apakah bisa jelaskan apa memang masih error,negatif,0,train
+9e144192787a,aplikasi error,negatif,0,val
+905d65cf310f,kenapa tidak_bisa transfer gopay bank padahal sudah upgrade bolak balik tapi tetak tidak_bisa jadi makin ribett,negatif,0,test
+0c130624cfd1,setelah update bikin risih saya karena adanya anjuran cicilan kek maksa banget biar kita ambil cicilan setiap transaksi pembelian pulsa lampu dll tolong hapus saja bikin dongkol,negatif,0,train
+0693a09bba76,saya sudah login deals angka hari dapatkan hadiah saldo angka tapi tidak_pernah masuk sampai sekarang angka oktober sampai angka oktober tgl angka deals sudah tidak_ada saya liat jadi sekarang jarang pakai lagi semenjak bohongi seperti,negatif,0,test
+1f630b3f2dae,sangat bagus,negatif,0,test
+01154142bfa3,uang saya hilang,negatif,0,train
+d5887b7bc107,kenapa cicil ku tidak_bisa aktifvikasi emojinegatif,negatif,0,train
+e88f191768fd,sekrang gila saldo angka angka angka hilang sendirinya koplak ajier,negatif,0,train
+7da5999177a1,tapi syng ada batas maksimal transaksi aplikasi serupa ada batas max tapi tidak_serendah,negatif,0,train
+1527e9bf4e99,saya mau isi saldo nominal gagal terus kenpah jir padahal limit saya kosong,negatif,0,test
+2439013126f8,tidak_aman banget masa bisa login hp orang lalu buat apa verifikasi wajah kalau hp orang akun kita bisa login terus akun saya hilang parah sii,negatif,0,val
+f910cb5cccaf,angka angka tidak_bisa transaksi buat topup ovo,negatif,0,train
+99f86a933c06,saya tidak_bisa terbuk,negatif,0,train
+7f013b2b63fa,kenapa saya belum_mendapatkan email persetujuan penghapusan akun sudah 1bulan setelah saya mendaftar kan penghapusan akun tolong bantuannya akan saya perbaiki penilaian bintangnya jika hapus akun setujui,negatif,0,train
+69212a2b463c,monyet,negatif,0,val
+db8a14be2c5b,aplikasi lumayan cepat buat transfer uang tapi lambat waktu proses juga waktu upgrade error mulu padahal saat saya sentuh sudah teridentifikasi jelek bet sumpah,negatif,0,train
+f8101bd37de7,ok,negatif,0,train
+3eea9f030dda,kalau ganti hp ribet verikasinya,negatif,0,train
+bd1bae6a43a4,sudah lunaska semua cicilan malah tidak_kasih pinjam lagi capek pakai,negatif,0,train
+c34a0e72e456,proses mendownloadnya lama,negatif,0,train
+d51495f2ad43,hebat,negatif,0,train
+0d9c411888fa,tiba tiba banget ada tagihan cicil padahal tidak_pernah pinjam saldo juga dipotong otomatis tagihannya tidak_bisa hapus sangat kecewa,negatif,0,train
+e7b7801b49b8,mengapa saya tidak_dapat menarik penarikan bonus berupah uang tarik saya apakah permainan boong,negatif,0,train
+67279f38bab0,sekalinya ada cicil limit tidak_pernah bertambah padahal tidak_pernah telat,negatif,0,train
+cd4547e4ee00,hilang sendiri sekitar angka,negatif,0,val
+2733afa8e14a,tidak_bisa scan,negatif,0,val
+50f0ae9a20ab,jangan_bikin ribet dink tidak_beli pulsa ko harus bayar tagihan padahal tidak_neli tolong jadi k klik bayar,negatif,0,train
+f498059338e9,tbtb mau kepotong duit,negatif,0,train
+b2870f56a649,sekarang parah tagihan sudah lunas tidak_punya cicilan kenapa ya cicil saya dibekukan,negatif,0,train
+4751bba4832e,e a ep angka w mauedding whatsapp drw,negatif,0,train
+90867e9e90fc,sebenernya membantu banget cuma kenapa sudah angka bulan tidak_bisa buat beli pulsa top up shopee pay cek aktivitas semua loading muter mulu sudah dibersihkan data terus uninstal download ulang login ulang tetap saja tidak_bisa,negatif,0,train
+50d77c12d11e,mantap,negatif,0,val
+9517ea068016,kok tidak_bisa transfer ya gagal mulu tadi,negatif,0,val
+41a9fa1d1088,maaf admin kenapa saat mau digunakan beli kuota pulsa pulsa listrik kirim uang selalu tidak_bisa dibuka error padahal sudah update mohon diperbaiki ya,negatif,0,train
+a57025f5af1b,saldo suka berkurang padahal tidak_dipakai,negatif,0,val
+e30c88031d76,semua fitur bagus hanya saja kebiasaan sering terjadi fitur cicil sudah lunasi sebelum jatuh tempo malah tidak_bisa gunakan hampir angka bulan tidak_tersedia tapi fitur saldo ada guna buat apa kalau tidak_bisa gunakan percuma donk saya jaga akreditasi pembayaran tapi fitur tidak_bisa pakai lagi selalu bgini malah skarang bekukan limit padahal sudah lunasi parah,negatif,0,train
+ae47a4b27f9f,uangku hilang1 angka angka bagaimana bisa ganti tidak tidak_dikit lo,negatif,0,val
+e0d00b52b44b,halo selamat malam kenapa kan dia mau kirim nomor email tapi nama emailnya beda bukan_aku kenapa ya,negatif,0,train
+c6343516651b,sering error gangguan saat urgent mau transaksi eh notif mengulang bahaya uang bisa terkirim berulang,negatif,0,train
+270d879ff186,lambat sekali jlek mnjengkelkn apa sayh hupus,negatif,0,train
+43531f0c5b04,pembaharuan terbaru bikin transfer susah menu kirim setelah memasukkan nominal tidak_muncul,negatif,0,train
+e112c73a8e75,uang kejebak akun mati nomer sudah tidak_aktif lupa pin tidak_bisa ambil memcoba login susah apakah masih bisa kasih solusi mencoba cht diana tapi tidak_jelas hanya bisa lakukan ikhlaskan adeh,negatif,0,train
+42637e39f865,cicil harus menunggu,negatif,0,test
+2aa3cf7c0142,aduh bagaimana masih tidak_bisa masuk aplikasinya emojinegatif,negatif,0,test
+fad72c564844,semenjak update tidak_bisa premium pas mencet upgrade premium malah loading lama selesai loading tetap tidak_mau macam mana kita masukin data ktp kalau tidak_mau,negatif,0,train
+70f62015b292,apani bgst saya ketarik semua sama play store tanpa_persetujuan saya balikin saya anj aplikasi tidak_aman,negatif,0,train
+701f0affe7a6,kesel sudah beberapa kali sering login tapi harus verifikasi muka tapi pas verivikasi suruh kedip sudah kedip tapi sistemnya kaya tidak_berfungsi kesel,negatif,0,train
+222eb83aaa82,apliksi tidak_jelas cicil dulu tidak_naik naik limit sialan,negatif,0,train
+4f8aaa46df89,kenapa cicil saya dibekukan sementara padahal tagihan sudah lunas semua aneh kan,negatif,0,train
+526b5b24c241,tidak_bisa memakai cicil payah,negatif,0,test
+c3080cccb1b2,aktivasi cicil gagal terus padahal pengeluaran tiap bulan atas nominal terus,negatif,0,train
+0bd735a7ccf5,konyol tidak_usah mempersulit anj kalau mau bayar beli skin game pembayaran tolak pembayaran tolak konyol terus gmana duit saya diemen aplikasi konyol satu nj mending saya pindah gopay lol,negatif,0,train
+b9be20b9e3c8,anjay baru saja krm tmn nominal tinggal nominal makin gila sekarang aplikasi,negatif,0,test
+26017366b976,g aman gampang kena hack,negatif,0,train
+075dddec28a5,skin skin sgala bikin berat hp tau,negatif,0,train
+9fdaa6e8dbca,saya kecewa karena saldo saya terus terpotong biaya admin mohon diperiksa diberikan solusi agar saldo saya tidak_terus berkurang saya berharap dapat memberikan pelayanan lebih baik transparan mengenai biaya administrasi terima kasih,negatif,0,train
+a9e56341ff92,kecewa cicil d beku sementara,negatif,0,train
+10c5c427b5b0,kenapa aplikasi saya tidak_bisa nerima teransferan ya,negatif,0,train
+37d094c74e7e,sering error,negatif,0,test
+811e36be9258,kena potongan wae,negatif,0,train
+dac470db3f60,transaksi tidak_bisa pakai,negatif,0,train
+b23b89adc8b0,sering tidak_bisa ngirim banyak sekali kendala aplikasi sering bermasalah,negatif,0,train
+d201a1a7da77,tidak_bisa ngegunain cicil,negatif,0,train
+8807e3a9f9b4,error terus bilang maaf sedang banyak bertransaksi mohon menunggu sebentar kalau tidak_gitu maaf jaringan anda sedang tidak_stabil padahal ya lancar saja buat youtube,netral,1,val
+af259aba98f0,tolong pihak ada in cicil diakun saya saya bingung kalau akhir bulan saat token habis tidak_punya pegangan buat uang bensin,netral,1,train
+3a87f5c58ba2,duh kesel pakai bangetlah sudah bihapus didownload lagi tetap ja tidak_ada gunanya masih tidak_bisa buka menu pulsa data kalau bgni terus bisa bisa no hp aku bisa hangus bos emojinegatif,netral,1,train
+6d683afdb2a3,tidak_bisa cicil,netral,1,train
+a09256a61f44,dear iklan lu jangan_pakai ai jangan_keliatan kek buzzer tolol pemerintah pakai ai keliatan banget kisminnya tidak_punya ide buat bikin iklan,netral,1,train
+42b11bcb63e1,kenapa saya tidak_bisa dapt cicil,netral,1,train
+1935218b0b1e,ko aplikasi tidak_bisa terbuka malah kembali mulu,netral,1,train
+491a690f1a77,admin saya saran bebas biaya mdr qris merchant mohon tetap lanjutkan terus sekarang saya tidak_pakai qris bisnis lagi menerima pembayaran karena sudah kena potongan transaksi diatas angka angka tetaplah konsisten program qris bisnis free mdr angka membantu umkm bertumbuh,netral,1,test
+2037d250a624,bagus,netral,1,train
+e60894e1505a,saya sudah melunasi tagihan cicil tapi cicil tidak_bisa pakai lagi tulisan bekukan sudah satu bulan parah banget parah,netral,1,train
+bbf84fac0fc9,limit cicilan nominal suruh buat blanja dpt apaan nominal instant belum_bisa pakai akun sudah premium payah,netral,1,train
+fec72a6f20ba,saya tidak_bisa buat bisnis padahal saya sudah premium kan saya tolong segera perbaiki bisnis saya karena saya ingin gunakan qris bisnis tersebut,netral,1,train
+27dde7c70ab7,kenapa saya jadi tidak_bisa melakukan penarikan instan sebelum lancar ajaa,netral,1,train
+874a0e332d50,kenapa ya fitur instan dah keluar tapi belum_tersedia padahal saya pengguna aktif ber tahun cicil seaya bayar tepat waktu terus nama xnamax,netral,1,train
+eccdbcf55df3,sangat puas,netral,1,val
+3d85cdf8b09e,setelah pembaharuan malahan tidak_bisa buka kusut banget asli hadeuh mencret log in malah mental mulu,netral,1,train
+6caea0c653d8,sibal ngelag mau bayar tidak_bisa terlalu sering lag,netral,1,train
+9049713c420f,oke si tapu suka bug bagian saldo,netral,1,train
+59f952192008,kerja,netral,1,test
+49d46125d6f2,mudah retas akun,netral,1,train
+b925db35f389,pengambilan gopsy pakai atm bersama cara masuk lengkap alamat email anda ktp,netral,1,train
+c0880282f218,bisa minta tolong hapus data pendaftaran cicil karena saya luar negeri karena saya salah ngisi saya minta tolong bantuan,netral,1,test
+3eb13b9b20cb,lumayan baik,netral,1,train
+bbd86d5c13e9,pelit cicil tidak_pernah aktip,netral,1,train
+e81cab2fb184,hai kak bagaimana saya kok ada kendala saya tidak_pakek cicilan kenapa tiba tiba uang saya potong tagihan padahal pas transaksi saya bayar lunas malah uang saya kepotong saya chat diana malah jawaban nunggu masalahnya bukan_uang saya kak tidak_ada tangguan jawabnya,netral,1,train
+4ae89cdcb97a,belakangan tidak_tahu kenapa aplikasi saya tidak_bisa buka apa pengaruh ponsel kenapa padahal sebelumnya normal saja jngankan sidik jari buka saja tidak_bisa saya sampai stres saya tidak_ngrti ig saya dah coba hapus data bahkan saya unistal terus download lagi hasilnya sama kalau download bisa tapi tidak_bisa buka seakan akan menolak,netral,1,train
+d0a9f346ff94,jangan_bayar listrik pakai saya biasanya bayar cuma nominal sampai nominal bulan bisa jadi nominal nominal bulan disini 2x lipat,netral,1,test
+2f62263ee4c8,kenapa saat saya transaksi free fire suka ada bacaan pembayaran tolak,netral,1,test
+d016f60c2e94,bagus fitur ya masih butuh perbaikan,netral,1,train
+56442c63c2a2,lagi posisi kesel sama aplikasi sudah berapa kali download tidak_bisa sudah instal langsung berhenti begitu saja paketan unlimeted jarigan 5g juga ada woy malam sampai jam segini makin tidak_jelas loe,netral,1,train
+071ba103a7d1,setelah update malah ganguan banyak orang bertransaksi terus,netral,1,val
+8782f3a50cbd,kenapa stelah udate kok tidak_bisa dibuka aplikasi,netral,1,train
+025f32032610,hp saya tidak_dalam keadaan root poco c85 kenapa terdeteksi root aplikasi,netral,1,train
+c2693136e1b8,coba bisa kayak mbanking selang beberapa saat tiap mau buka butuh login ulang masukan sandi kalau tidak_sidik jari pasti lebih aman ribet tapi lebih merasa aman kalau sekali login coba log out begitu konfirm login lagi langsung bisa login tidak_butuh verifikasi sandi sidik jari,netral,1,train
+343e438b9c24,bisa bisa suruh pakai premium tidak_bisa beli uang pas tulis pembayaran ditolak karena saldo tidak_cukup,netral,1,train
+681a97a8c71e,bagus saja,netral,1,train
+f1879963e5bb,bagus,netral,1,train
+442efc6c365b,sudah update tapi selalu keluar bertuliskan telah berhenti saya mau transfer susah,netral,1,train
+45e4c53a4d3a,suka pakai semua jadi mudah,netral,1,train
+57026d2e111c,sangat baik,netral,1,train
+de2aad286fe1,tolong bug dibenerin lagi masa iya ganti pp malah ngestuck pp lama mulu terus juga kalau ngehapusin kontak sering kita kirim tuh muter terus,netral,1,train
+cef89050b933,pak kenapa ku susah buat menu cicil saya ingin tahu sisa berapa tagihan utang saya,netral,1,val
+4f6ad6f8b930,kenapa nominal uang suka ngebug padahal ada saldo tapi situ tertera nol refresh beberapa kali tetap nol bikin kaget,netral,1,train
+23373caa75a8,tidak_bisa dipremiumin padahal sudah ikuti cara ada aplikasi tertentu tapi tetap saja tidak_bisa premium tolong perbaiki jangan_read min tolong secepatnya selain juga pengerjaannya dipercepat masa premium nunggu hasilnya angka hari tidak_masuk akall lama mana hasilnya tidak_bisa kayak gagal gitu lagi nyobain lagi semoga premium bisa oh iya min fitur suka ngeleg gitu sudah aku refles in tetap saja ngelegg bukan_sinyal tapi aplikasi bermasalah,netral,1,train
+2cf20fac9c65,kurang bagus karena sering gangguan,netral,1,train
+8f14fbee7919,susah masuk akun jadi susah mau ngambil uang,netral,1,train
+14b0b9821768,hasil transfer tidak_bisa bagi kirim whatsapp penerima mohon maaf terima kasih,netral,1,val
+a38292dacf20,saya keluar sendiri siap update angka bagaimana,netral,1,train
+a66e0d1d939a,aplikasi bagus banget tapi sayang instan tidak_bisa gunakan padahal bayar selalu tepat waktu jadi percuma saja ada limit tapi tidak_bisa gunakan masih mendingan cicil,netral,1,train
+ced9f21b6f26,ada limit cicil tidak_bisa gunakan,netral,1,train
+fac2a0af0b22,dompet sangat cepat proses kirim mengirim uang,netral,1,train
+a7717ea9a2d5,cukup membantu,netral,1,train
+c576360b9e15,ya pengalaman sebagai pejuang rupiah tanpa_kenal hari tanggal merah intinya mencari rejeki halal barokah jadi tukang pijat keliling,netral,1,train
+8687c1d1258f,kenapa aplikasi login keluar terus,netral,1,train
+252774bbde6c,yasallam,netral,1,train
+42d8fd81f853,bagus,netral,1,train
+5d29c69fdc24,aplikasi buruk tidak_bisa buka apalagi pas uang masuk tidak_ada notifikasi,netral,1,train
+61d1703351af,bagaimana cara agar cicil saya tidak_dibekukan,netral,1,train
+a656bd442d52,saya setiap isi saldo kenapa selalu dipotong,netral,1,test
+d8799adb7362,lumayan bagus hanya saja playter tidak_bisa diaktifkan,netral,1,train
+01c797e636a2,kenapa ya aplikasi saya selalu tidak_dukung jaringan,netral,1,train
+40e5c68ffe58,kenapa cicil saya tidak_bisa,netral,1,test
+8d3b3de1b580,makin sini makin error,netral,1,val
+49a450e11a01,halo tim customer service saya ingin melaporkan terkait fitur cicil akun saya saat dibekukan tidak_dapat digunakan padahal seluruh tagihan cicil saya sudah saya lunasi tidak_memiliki tunggakan saya juga selalu berusaha menyelesaikan pembayaran sesuai ketentuan berlaku mohon bantuannya melakukan pengecekan akun saya memberikan informasi mengenai alasan cicil saya dibekukan serta apakah fitur tersebut dapat dipulihkan kembali jik,netral,1,train
+f9987381de36,tolong akun konfirmasi pengajuan pinjaman saya cicil soalnya sudah saya ajukan malah tolak saya mau ajukan lagi semoga bisa aminn saat saya kasih bintang 3dulu nanti kalau berhasil saya kasih bintang angka plus saya komentar terbaik,netral,1,train
+ffaca4b2eed4,bagus,netral,1,train
+828e2b62cc3b,kenapa tidak_bisa buka selalu keluar sendiri,netral,1,test
+69eeb564532f,angka bintang dulu kalau sudah bisa instan baru saya ganti angka oke,netral,1,train
+4f2924f37e33,kenapa si suka kluar sndri,netral,1,train
+0bd9068c223e,bagus cuma saldo pernah hilang sendiri tanpa_ada transaksi jadi penguna sangat kecewa,netral,1,val
+468f7e2202a0,lumayan bagus,netral,1,train
+9d035d0e5638,kecewa sudah upgrade malah tidak_bisa kebuka,netral,1,test
+d2792a24dc52,kenapa ya aplikasi dananya tidak_bisa d buka y sudah d dowlond malah balik lagi k menu utama sudah brp x d hapus downdlond lagi tetap saja tidak_bisa d buka menu dananya coba kasih thu caranya kenapa tidak_bisa d buka k menu dananya,netral,1,train
+5f41cb7fc0f5,fitur scan qriss pengguna bisnis belum_update jadi merchant bisa melakukan scan lanjutkan saldo merchant sekarang harus nunggu angka hari dulu langsung masuk,netral,1,train
+26dbe5a3db74,cicil saya tidak_bisa pakai,netral,1,train
+a5cc45de9d8f,kenapa aplikasi berheinti terus,netral,1,train
+cbf5b54c7ede,fitur cicil perbaiki telat bayar sudah ada denda masak masih bekukak,netral,1,test
+f4eb77799532,sudah lama diperhatiin kok suka susah ya mau liat riwayat tolong segera perbaiki,netral,1,train
+f6f77b56ee5b,bintang aku kurangi karena cicil saya dibekukan,netral,1,train
+0d3f83e01277,mau bayar tagihan susah banget aplagi mau pinjam,netral,1,train
+82eb64c113d6,lumayan,netral,1,train
+2f77a7f1228d,kasih bintang angka dulu fitur instan cuma pajangan doang,netral,1,test
+988681e9aefe,coba benerin dulu servernya saya pengen verifikasi games buat top up tidak_bisa bisa,netral,1,train
+e34a24afed0e,pitur instan sudah ada tapi belum_ada limit kapan ya kasih limit ni dah angka hari pitur ada lagian lancar terus gunakan,netral,1,train
+3f69b897fdf9,sangat profesional,netral,1,train
+21117094ee89,aplikasi bagus,netral,1,test
+304fbd318d30,tolong respect cicil,netral,1,test
+7da957f5bda8,jadi,netral,1,train
+bc7614fd6abc,setelah update kedetek root hp saya padahal hp saya tidak_diroot,netral,1,val
+affbb2315e6f,min kenapa menu bisnis tema tidak_berubah jadi pokemon juga tolong diperbarui lagi,netral,1,train
+dfcceffb3117,oke,netral,1,train
+5776e0f24cb0,kn xbv nxbm ddnya mboh muonn rt komunitas ngv jnnr,netral,1,val
+c69d34ee1949,kenapa kok tidak_bisa cek histori live chat,netral,1,train
+7de8215d1dad,event scam,netral,1,train
+f558496e4ee0,pas mau nukerin point saldo malah error anj padahal sudah pas jam tanggalnya jaringan juga bagus sudah pindah data tetap saja oon,netral,1,train
+55914e48b8bd,sblum diperbarui ni aplikasi masih normal kalau masuk pas sudah update mlh aneh stak logo diawal buka,netral,1,test
+3c24ea3beaf9,tolong bantu aktifkan fitur instan,netral,1,train
+bfa3631bca9c,naikin limit cicil sama transfer bank angka bulan cuma angka kali gratis kaya produk sebelah kalau bisa,netral,1,train
+aedf301e0bf9,halaman riwayat transaksi loading sekali dimuat mau kirim bukti transaksi saja tidak_bisa,netral,1,train
+be90a65f05c3,saya memohon kepada pihak agar mengeluarkan akun saya secara permanen sebab akun saya terdeteksi judol jadi saya memohon sangat kepada pihak agar memberikan bukti bahwa akun saya telah dikeluarkan secara permanen tidek melakukan lagi transaksi judol,netral,1,train
+9312fd66a545,semenjak update aplikasi jelek bermasalah tidak_bisa buka,netral,1,test
+688e8ee3eaa1,akhir sering gangguan,netral,1,train
+e3c4a4146386,aplikasi kerak,netral,1,train
+5b1bdc5cc511,saya merasa kurang puas karena cicil tidak_cuma nominal apa lagi pinjamannya tidak_ada,netral,1,train
+704e902feab4,bagus tapi kalau mau buat akun ribet banget tidak_dapat sms semoga kedepannya bisah perbarui,netral,1,val
+3a0b430e24d9,bagaimana cara membuka cicil min waktu saya salah memberikan ktp saya mau daftarin ktp istri belum_ada limit tapi saya pakai ktp saya berlimit,netral,1,train
+4c0be29656f8,apgred lama bangat,netral,1,train
+a91db63d0fac,limit cicil saya sudah berbulan bulan belum_juga tersedia,netral,1,train
+8a77fa71c28c,misi tema pokemon sudah kelar malah tidak_ada angka fun koleksi temanya terlalu banyak update,netral,1,train
+d2ec8c37684d,cicil saya tidak_bisa digunakan,netral,1,train
+447a92064cc1,keren,netral,1,train
+2969732c4b7b,kok aplikasinya tidak_bisa bukak bagian kirim beli pulsa tidak_bisa perbarui bagaimana bagaimana bos tlg cek dox,netral,1,val
+76a37b6ac422,lambat lambat,netral,1,train
+3349a7902374,ngebug mulu aplikasi,netral,1,train
+5351267b4de8,kurangnya agent chat real time agen ai tidak_bisa menyelesaikan masalah tolong diperbaiki setelah saya membayar cicilan cicil kok saldo saya dibekukan,netral,1,val
+f206c9e3cbba,aneh akun saya cicil tidak_pernah bisa aktivas penguna lama dibilang belum_memenuhi syarat hadewh aneh banget aplikasi i,netral,1,train
+0681254793d1,kenapa akun ewallet rekening saya terdaftar nomor hp pas dibuka saya liat profil saya kenapa nomor saya tidak_aktif ada pilihannya,netral,1,val
+ed9d93eab73c,bertahun tahun pakai aplikasi sekarang malah emosi mau beli token tidak_bisa buka menunya mau liat aktivitas tidak_bisa jugak hadeh,netral,1,val
+6d0b7c19d081,makin lama semakin banyak potongan saat kirim terima saldo padahal transaksi sesama tapi pakai potongan saldo,netral,1,train
+efadae28aac7,setelah saya upgrade versi terbaru ketika membuka fitur aktifitas hanya keluar layar hitam,netral,1,test
+72dbc055efe0,bingung mau kemana diana tidak_ada buat ngecet kk mohon bantuannya tidak_bisa login,netral,1,train
+0945d1b30c64,semua lebih cepat praktis mantap,netral,1,train
+e606a44a870f,okelah,netral,1,val
+d674834c7eda,tiap hari abdate terus tapi tidak_ada gunanya fitur malah makin error tidak_bisa gunakan tolong aplikasi segera perbaiki,netral,1,train
+b46034c4b254,makin lama makin tidak_jelas duit sering hilang kesedot paylater didana padahal tidak_pernah paylater apapun sudah ngajuin pengembalian krna memang tidak_pernah paylater malah tidak_bisa,netral,1,val
+827e35d355ba,kadang lambat banget,netral,1,train
+5bdc3f0a628f,sudah update premium tapi tidak_bisa bikin bisnis,netral,1,train
+77fe77958d19,lambat,netral,1,train
+147b3753f19d,oke aplikasinya,netral,1,train
+e913fa234cb0,setelah top up saldo tidak_bertambah tidak_ada aktivitas tolong perbarui aplikasi jangan_membuat jadi rugi,netral,1,train
+c30916211a1d,bagus cuma setiap ada event kayak serba nominal pas voucher dibagikan contohnya jam angka angka pas sebelum event mulai eventnya masih bisa diakses pas sudah mulai rebutan voucher jam angka angka tiba tiba ada masalah error tidak_bisa kebuka hadehh,netral,1,train
+580b5b91f876,simpel,netral,1,train
+8632d3800c8f,ok banget,netral,1,val
+8ab93df1d635,kok cicil saya tiba hilang,netral,1,train
+2154851880d4,baik,netral,1,train
+99920f719b82,terima kasih,netral,1,train
+42961d0344c2,error,netral,1,train
+3e3341bd5412,tingkatkan lagi ya keamanannya soalnya ku tiba ada transaksi keluar tidak_ketahui detail,netral,1,train
+08182e78ad1e,ya lancar,netral,1,train
+2f29cf1c5feb,versi lebih lawas,netral,1,train
+90ca180123f7,kenapa suka hlg2an terus ya saldonya sudah gtu tidak_beli tolong apa tiba saldonya hilang mending hilang cicilan pula ditmbh ada potongan otomastis aneh chat customers service tidak_pernh nyambung apa bahas jawabnya apa,netral,1,val
+001ffc4f55e0,kenapa ko sering bag tidak_bisa liat aktifasi,netral,1,train
+078181c1f465,kenapa saya tidak_bisa mengunakan cicil lagi,netral,1,train
+6934e2338fd9,saya tidak_bisa topup,netral,1,train
+483b7d405302,setiap saya transfer bank lain kena potongan angka angka awalnya saja gratis,netral,1,train
+f1b440aaca59,bagus sekali,netral,1,train
+145a67c1e4b7,berapa batas limit,netral,1,train
+d79e9789ad8e,susah,netral,1,train
+640735ccf02b,gas terus,netral,1,train
+62e7625272c0,instab saya belum_bisa digunakan kenapa,netral,1,train
+1fa5c3dfb306,aplikasi bagus tapi kenapa saldo saya bisa ilang tidak_terdeteksi tidak_ada transaksi benci banget mana bukan_duit saya,netral,1,train
+b1e576313cf5,melihat aktivitasnya selalu lambat padaal sinyal kenceng,netral,1,train
+a7b90d1bb203,collab skin pokemon bagus tapi detail transaksi skin tidak_kelihatan,netral,1,train
+bb639352dfb6,nitifikasi pemberitauan lambat sekarang ada admin angka setiap topup tidak_suka aku,netral,1,train
+b07d4faf5744,puas banget,netral,1,train
+c842a1ac83fa,bantuan pertayaan jawaban lain paham jawab komputer bukan_admin cicilan sudah ter bayar kenapa tidak_timbul lagi ada tulisan tidak_ter sedia kalau dasabah bayar lewat dalam waktu angka hari kerja kemungkinan maklum bos qu saya lewat satu hari lupa tidak_top ap ko langsung layanan cicilan tidak_ter sedia,netral,1,train
+790b093bb5ae,tolong min aplikasi cicil saya tidak_tersedia xnomorx terima kasih,netral,1,train
+5b2e736205b6,menu cicilnya saja tidak_bisa digunakan padahal ada limit saya tidak_punya tagihan tapi cicilnya tidak_bisa digunakan,netral,1,val
+b7f853d83eab,cuku baik,netral,1,train
+573feb5424b1,aplikasi ok,netral,1,train
+f24008a98589,habis update kok malah jadi lambat pas proses loading buat liat bukti transaksi biasanya tidak_pernah lambat gini aneh amat,netral,1,train
+417062e40552,min susah banget buka dananya padahal aku cuma tinggal log in ada kode otp ak dah isi sudah benar eh malah kembali awal lagi minta lagi sampai disuruh besok lagi masuknya sudah 2hari loh,netral,1,train
+0e4fb199b721,aplikasi apan pakai kuota tidak_bisa pakai wifi koneksi mu terputus setelah update malah tidak_jelas banyak bug tolong pihak perbaikan secepatnya,netral,1,val
+c0659f3f7088,tidak_bisa ss bukti transfer fitue ss penting,netral,1,train
+5b83990c037a,knph setalah d apdet tidak_bisa buka lgii awalnya bagus tapi setelah apdet tidak_bisa kebuka,netral,1,val
+6502f50bfb5c,terasa aman buat saldonya belum_pernah ilang sepeserpun,netral,1,train
+af921e5403d6,dm kemana kak,netral,1,test
+bf0f1cb3cb3d,kenapa cicil saya tergembok atas nama xnamax,netral,1,test
+f81bfed40195,cicil d bekukan padahal tidak_memiliki tagihan,netral,1,train
+e29bacad79a1,kenapa saldo kirim situs tidak_masuk,netral,1,train
+1aebd2b6c200,aplikasi lumayan bagus tapi tolong ditingkatkan lagi soal keamanan soalnya rentan bahaya sekarang jadi tingkatkan keamanan ya terima kasih atas perhatiannya,netral,1,test
+8a4831e8917c,tolong bukak cicil saya,netral,1,test
+f58fb21572fa,limit kredit kurang,netral,1,test
+4459aeab6a52,cek cicil kok ngeload data terus jaringan normal mohon diperbaiki device renot angka pro os angka,netral,1,train
+59174f535606,memang sangat membantu,netral,1,train
+d1811341f8a8,sudah angka bulan lebih kenapa cicil saya tidak_muncul muncul,netral,1,val
+50ad1665b2c7,kok aplikasi saya sering tidak_bisa dibuka ya bagaimana solusinya,netral,1,val
+be3708bd84dd,akun saya tidak_bisa login setelan menghapus data penyimpanan,netral,1,train
+e1ed3afda923,god,netral,1,train
+8b676146d790,kenapa makin susah beli token listrik,netral,1,test
+f02cc27e5fa4,kenapa cicil tiba tiba tidak_bisa dipakai padahal baru pelunasan eh taunnya malah tidak_bisa dpakai,netral,1,train
+6095e6b21322,sudah bagus si cuma akun saya tiba tiba kena cicil padahal saya pakai saja tidak_tiba tiba harus d bayar,netral,1,train
+d3b9b47dff87,sangat membantu pembayaran lebih praktis,positif,2,val
+b0e0e04f10db,sangat simpel saat digunakan,positif,2,train
+da06447b283d,cukup bagus cukup memuaskan aplikasi jujur saja saya pengguna lama baru memberi ranting ulasan emojipositif,positif,2,val
+976011657407,josjis,positif,2,train
+3804159f7035,sangat membantu sejauh masih aman puas pelayaanya,positif,2,train
+a7f083a04421,sangat emojipositif,positif,2,train
+e81bd0f08830,mana keamanan saya wok tidak_ada,positif,2,train
+980471fc77e9,sangat membantu cepat,positif,2,train
+ba562d629e6a,kenapa aplikasinya semakin lama jdi lambat tolong perbaiki doonk masa cuma cek detail transaksi lambat,positif,2,train
+69174ee1b8ea,biar bintang menentukan,positif,2,val
+bac9afb68fa2,sangat mudah dalam bertransaksi aplikasi saya sangat puas,positif,2,train
+fe4e3012c704,lancar,positif,2,train
+34b59b810286,bagaimana cara delete activity,positif,2,train
+f738c9971a8a,bos bagaimana instan masa tidak_ada limit percumah munculin kalau tidak_ada limitnya,positif,2,train
+2edbf53224e1,mantap,positif,2,val
+e681c93ed7c6,hinsyallah amanah aamin,positif,2,test
+41060a59f235,suka keluar sendiri solusinya bagaimana min admin,positif,2,train
+6259f6a32fdc,jos jis,positif,2,train
+ccaf8257738b,mohon perbaiki database wilayah aplikasi saya mau upgrade premium menggunakan dokumen resmi tetapi bagian pengisian alamat pilihan wilayah bolaang mongondow selatan bolsel tidak_terdaftar aplikasi karena sistem mewajibkan alamat harus persis sesuai dokumen saya terpaksa memilih wilayah terdekat bolmong keesokan harinya pengajuan saya langsung ditolak otomatis sistem karena dianggap tidak_sesuai tolong segera update database kecamatan kabupaten sulaw,positif,2,val
+983cb063f6c8,bagus cuma cicilnya tidak_bisa oakai,positif,2,train
+db24c7579055,agak lambat,positif,2,train
+dd3a68e54d52,cukup mudah berbagi walao sedikit terima kasih semua kro aplikasi,positif,2,train
+ecdb5beb2a1a,good,positif,2,train
+b7df21a1351f,selama nyaman,positif,2,val
+91b5c49dd47e,sangat membantu,positif,2,train
+671e0d29050d,kok jadi banyak penjahatnya ya kalau lama nyimpen duit baru angka harian saja pas mau pakai kok tiba berkurang sudah tidak_aman kayanya pakai parah loe kok bisa akun qt kebobol orang bener tidak_aman sekarang pakai,positif,2,train
+38d8683e3c02,sangat berguna buat tidak_memiliki rekening bang,positif,2,train
+1e6479d67f33,lumayan,positif,2,train
+5b2c7d5908d0,sangat mempermudah,positif,2,train
+fa3f503ff596,alhamdullillah lancar dalam aplikasinya bertransaksi pembelian,positif,2,train
+b4787e36909f,aplikasi bodh dungdirekomend menginstal terus bikin memory menyempit,positif,2,train
+890114847747,mudah,positif,2,test
+58a572c7d779,kirim lewat memang debest,positif,2,train
+8ca2b1fb9232,buat pelanggan apakah pernah kehilangan saldo secara tiba tiba hilang saldo saya barusan hilang nominal tidak_tqhu bagaimana kok bisa,positif,2,train
+56b16d81fb00,mantab,positif,2,test
+eae153f4dba1,mantap,positif,2,train
+fc36bca2b38c,sedikit agak susah transaksi transfer bank konvensional mohon ditingkatkan lagi pelayanannya,positif,2,test
+09b58c3e791a,fitur bagus kecuali instan agak susah kalau mau penarikan semoga bisa diperbaiki lagi karena sampai saat masih sulit,positif,2,train
+8def405a225c,semoga bisa tambah bagus lagi emojipositif,positif,2,train
+1f14d63ff1e0,sangat cepat simpel terima kasih,positif,2,train
+b8f30fd58875,amanah,positif,2,test
+5b9876b683a1,gercep,positif,2,train
+ca27e3c60a21,kadang kada qta tidak_jadi,positif,2,train
+c15f344afe4e,lebih cepat emojipositif,positif,2,train
+304b347f7099,kwnapa fitur simpan kartu belum_bisa terus ya sudah berhari hari kapan bisa simpan rekening blu bank pembayaran expres pay ko cuma allobank rekening lain kapan,positif,2,train
+6e80094f1309,tolong perbaiki soal cicil lain krena pas buat pakai error,positif,2,train
+26ebe5ce1834,baik sekali,positif,2,test
+87b109e8377a,kenapa harus upgrade terus,positif,2,train
+7dcf039b68d1,salah satu aplikasi ewallet tidak_ribet digunakan sangat berguna banget mahasiswa rantau seperti saya akan tetapi jujur agak sedih skin pokemon universe kenapa tidak_permanen saya sudah lama nyelesain misinya eh tidak_permanen sakit banget kalau bisa permanenin saja skinnyaa semua karena seexcited sama misinya makanya aku kasih bintang angka emojinegatif,positif,2,train
+11591dd0a1f4,saya hampir tiap hari transaksi pakai aplikasi sudah bertahun tapi fitur instan saya belum_tersedia,positif,2,train
+89e29f6a56c5,sangat membantu saya,positif,2,val
+7c5b236c4477,aplikasi saya sangat terbantu,positif,2,train
+aeaa5cda72a6,cukup puas,positif,2,train
+4cbf911c07b1,makin berat aplikasi apalagi sejak ada skin digimon sering keluar sendiri aplikasi tolong benahi sangat mengganggu saat mau transaksi,positif,2,train
+9a8f5ed32d3b,halo tim customer care saya ingin meminta bantuan terkait akun saya sudah berhasil upgrade premium tetapi beberapa fitur premium masih belum_bisa digunakan termasuk fitur bisnis status premium sudah berhasil muncul akun saya sudah lebih angka hari sejak upgrade namun fitur saya perlukan masih belum_dapat diakses mohon bantu periksa status verifikasi akun saya sinkronisasi status premium penyebab fitur tersebut belum_bisa digunakan,positif,2,test
+194dbfb463cc,sebatas limit saldo minimal nominal ada perlindungan berbayar jadi mengendap ada perlindungan setiap detiknya ketika ada pembobolan lain bekerjasama berbagai mitra kemudahan transaksi kredit bayar lain ada juga fitur trading selain investasi bekerjasama mitra trading investasi ada juga history transaksi nasabah lain nama tanggal nominal saldo,positif,2,train
+6416d17bdb37,kenapa cicil tidak_bisa pakai,positif,2,test
+af0790602176,makin kesini makin kaya anj gangguan mulu,positif,2,train
+40498d8a4476,bagus,positif,2,train
+b01e2167feee,mau top up saja susah padahal saya dah nunggu lama tapi banyak bet kendala aneh pas hari hari biasa banyak bet stok tapi pas ada event malah habis saya tidak_butuh flash sale flash sale harga biasa juga gapapa saya dah niat mau top up pernah juga kejadian duitnya sudah ambil tapi harus nunggu lama hampir angka jam baru masuk,positif,2,val
+86bd985a1789,membantuku saat butuh uang cepat,positif,2,val
+7e2efacf98fa,bagus pakai,positif,2,train
+da95a972d874,kenapa cicil saya dibekukan,positif,2,train
+b8fed9d65d1b,alhamdulillah barokah emojipositif,positif,2,test
+39202833763f,sebenernya adanya ni bagus buat pembelian menabung jadi gampang tapi saya rasakan pemakaian sudah angka tahun ko sekarang sering banget ada ganguan seperti tidak_bisa membuka pembelian pulsa data terus tidak_bisa membuka bukti transaksi aktivitas sampai sekarang saya tidak_bisa membuka fitur ada dalam saya seperti pembelian token listrik pulsa lainya tolong segera perbaiki demi kenyamanan penguna,positif,2,train
+7504a6bb5f60,transaksi cepat mudah,positif,2,train
+02983d4671db,terlalu susah verifikasi ktp padahal sudah pas d bingkai,positif,2,train
+84549cea15a5,kalau bisa fitur transfer bisa digunakan juga akun bukan_premium kalau nunggu upgrade dulu premium susah karena kan cuma boleh satu akun premium jadi tolong developer dipertimbangkan,positif,2,test
+485def473acf,ssw nama xnamax,positif,2,test
+14e7a2544ab1,cukup bagus,positif,2,train
+063d65631b20,next time lebih canggih lagi bisa kirim sesama ewallet lain misal ovo go pay dll pasti malah banyak pakai,positif,2,train
+9bb869334598,iya aplikasi sangat membantu simpel tidak_ribet,positif,2,train
+215705bac7aa,terbaik emojipositif,positif,2,test
+e73ed5a80af7,keren,positif,2,train
+96e1c2e6e6d2,cicil saya kenapa dibekukan padahal saya sudah bayar,positif,2,train
+4100ce84a1f9,keren bro saya kasih stars,positif,2,train
+b88ab5d80085,5s saya sangat suka senang sekali emojipositif,positif,2,train
+61f865926e24,mempermudah pembayaran,positif,2,train
+fcf5b5492500,mantaf bermanfaat,positif,2,test
+702118112aff,cicil,positif,2,val
+014428fae74c,tidak_ribet praktis,positif,2,train
+937cd11fdd4c,sagatt bagus buat kirim uang lebih cepat,positif,2,train
+88b91e2b74a8,sukses buat,positif,2,test
+6fae96552596,mantap pokonya aman,positif,2,test
+52a62b883783,mantap,positif,2,val
+19ed4c054f95,mudah gampang pakai,positif,2,train
+7abf69657672,selalu memberikan kemudahan dalam setiap keinginan,positif,2,train
+642ad8085a5d,tolong bos cicil perbaiki sehingga pinjaman perbesar sejumlah nominal,positif,2,val
+4cca22eff038,jos,positif,2,val
+fbe08a9e6e26,cicil jangan_bekukan teruss kpan bisa gunain,positif,2,val
+6c67d4668474,sangat bagus baik tapi saya ada keluhannya admin kenapa fitur cicil saya tidak_bisa gunakan padahal sebelum bisa saya juga sudah melakukan pelunasan serta tambahan tapi kenapa fitur cicil saya tidak_bisa gunakan lagi mohon bantu saya kasih bintang karena saya merasa kecewa aplikasi padahal saya penguna lama baik aplikasi aplikasi sekarang sudah tidak_bagus lagi kenapa ya admin sampai sekarang cicil saya bekukan sudah angka hari,positif,2,train
+609c4ec01a64,siang kakak saya ingin menginformasi kan akun suamiku sudah meninggal bagaimana caranya menghilangkan verifikasi wajah suamiku ada didananya,positif,2,train
+42f1bd5a5b1d,nice,positif,2,val
+152776c694e0,bagus sangat membantu melakukan pembayaran secara online,positif,2,test
+1a490392993d,selamat malam admin saya punya keluhan ktp saya hilang nomor lama saya juga sudah lupa saya mau upgrade saya agar menjadi premium nomor hp baru tapi saya sudah tidak_memiliki ktp nomor lama saya em emojinegatif,positif,2,test
+44c243e48c2b,good emojipositif,positif,2,train
+b7be9c24c914,seru,positif,2,train
+f93d294d82e7,kenapa tidak_bisa buka padahal mau ngambil uang kiriman orang,positif,2,train
+82742afc2793,sangat memudahkan saya terima kasih,positif,2,train
+cd58b894efa5,baik,positif,2,train
+9f5ca29191c0,sering lambat,positif,2,train
+93d80aaf6f37,puas banget pakai aplikasi inu,positif,2,train
+d3e28a1f37d4,terima kasih saya suka banget,positif,2,test
+c984cc1326f7,aplikasi dihp saya tidak_mau dibuka apa masalahnya,positif,2,train
+f0f2e24779a3,cepat tepat,positif,2,train
+055aa2c31392,terima kasih kepada time paling keren mempertahankan selalu lancar,positif,2,train
+88336a6216c2,bagus banget,positif,2,train
+bf91ad977c23,aplikasi memang mantap,positif,2,train
+26ff2b23f2e8,membantu,positif,2,train
+e44c9dcd5783,bagus proses cepat sangat membantu aman,positif,2,val
+7f243724e1bc,sangatlah bagus,positif,2,test
+6b86297a3629,mohon bantuanya misalkan ferivikasi wajah memakai wajah anak apa bisa karena punya saya pribadi sol daftar melaui foto ktp kk ferivikasi wajah orang tua saya mohon solusinya,positif,2,train
+5f293bdb9f6e,keren transaksi cepat rekomendasi banget,positif,2,train
+e0b962dad77c,sakarang sering kali ada gangguan sistem sedeng sibuk,positif,2,train
+6eb47cd5a3ac,saya sangat suka,positif,2,train
+1a123ca7d986,bagus dah juga terpercaya,positif,2,train
+ee55185957b6,the best,positif,2,train
+a4ca0b4c1f5d,mudahhan dipergunakan menolong agama allah swt,positif,2,train
+bb44defd8f07,oke saja,positif,2,train
+e349c904ede5,memuaskan,positif,2,train
+890aecfeb47f,mantap mantap betul,positif,2,test
+24e89e7cf5cd,sangat mudah murah transaksi transfer ataupun belanja,positif,2,train
+fb02c3f50050,mudah gampang cepat,positif,2,train
+42a1478eb4d9,wahh terima kasih min sekarang aplikasinya sudah berjalan normal berkat saran mimin,positif,2,train
+98ea4df650c1,sangat membantu tapi aku trauma setelah uangku dirampok hilang nominal tanpa_ku transaksi apapun apl tidak_bisa kasih solusi hanya ngeluh lapor dijawab csdana ngomong macam ngomong sama robotbodoh jadi adanya promosi simpan uang beli emas meski tidak_banyak aku ketar ketir juga intinya takut dirampok tanpa_aku transaksi apapun,positif,2,val
+a63a72e0b201,tolong aktif kan cicil saya saya sudah banyak kali top tapi belum_bisa gunakan cicil,positif,2,train
+09931c96c84b,mantap jos,positif,2,train
+24d0af2e1e5c,aplikasi simpan uang mantap,positif,2,train
+267fc817e3d5,cicil saya belum_tersedia terus sudah menunggu angka hari lebih tolong muculkan aktivisa emojinegatif,positif,2,train
+4db79268a7d4,alhamdulillah mudah2an fozitip dikabulkan allah swt keuangan rejeki halal berokah aamin,positif,2,val
+20cb6890aa36,mantap satset,positif,2,train
+51c7e53785b4,mantap appk,positif,2,train
+9f92983d5cd4,sangat puas sekali,positif,2,train
+96d2ad10e9d8,tetap terbaik selalu sukses tetap jaya,positif,2,train
+33776aa6ec0a,iya banggus,positif,2,train
+57406752f980,ok mantap mudah cepat terpercaya,positif,2,train
+eeef00f42e5b,mudah banget,positif,2,val

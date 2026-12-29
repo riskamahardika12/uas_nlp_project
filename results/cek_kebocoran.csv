@@ -1,0 +1,5 @@
+versi,split,n,identik_dengan_train,macro_f1_semua,macro_f1_tanpa_identik
+v1,val,74,3,0.4907,0.483
+v1,test,72,0,0.6558,0.6558
+v2,val,74,3,0.4923,0.4849
+v2,test,72,0,0.6698,0.6698

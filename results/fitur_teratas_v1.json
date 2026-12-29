@@ -1,0 +1,44 @@
+{
+  "negatif": [
+    "tidak_bisa",
+    "tidak_jelas",
+    "padahal",
+    "hilang",
+    "cicilan",
+    "sementara",
+    "sering",
+    "malah",
+    "sudah",
+    "bikin",
+    "sama",
+    "kecewa"
+  ],
+  "netral": [
+    "jadi",
+    "bagus",
+    "baik",
+    "oke",
+    "kenapa",
+    "lambat",
+    "lumayan",
+    "cicil",
+    "event",
+    "ya",
+    "tidak_bisa",
+    "akun"
+  ],
+  "positif": [
+    "mantap",
+    "sangat",
+    "cepat",
+    "emojipositif",
+    "mudah",
+    "keren",
+    "puas",
+    "good",
+    "jos",
+    "saya sangat",
+    "mempermudah",
+    "cukup"
+  ]
+}

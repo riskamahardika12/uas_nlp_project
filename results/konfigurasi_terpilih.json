@@ -1,0 +1,25 @@
+{
+  "LogReg": {
+    "varian": "G. C+D+E tanpa 'dana'",
+    "opsi": {
+      "kamus_tambahan": true,
+      "stopword_dulu": true,
+      "emoji_token": true,
+      "hapus_dana": true
+    },
+    "C": 0.3,
+    "min_df": 2,
+    "cv_macro_f1": 0.4835,
+    "cv_std": 0.0569
+  },
+  "LinearSVC": {
+    "varian": "E. + emoji",
+    "opsi": {
+      "emoji_token": true
+    },
+    "C": 0.1,
+    "min_df": 2,
+    "cv_macro_f1": 0.4783,
+    "cv_std": 0.0515
+  }
+}

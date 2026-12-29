@@ -1,0 +1,517 @@
+id,text_raw,score,label,label_id,split
+a06877b15d18,"semoga nerakamu paling dalam sungguh penipu,uang saya hilang mau verifikasi data tidak bisa juga aplikasi penipu,kembalikan uang hasil kerja keras saya 😭😭😭",1,negatif,0,train
+ce50a3b0aece,"sering bngt gangguan, tiap mau kirim uang,gajelas",1,negatif,0,train
+affa715fbbd5,"sampe kapan ini, nautin debit gak bisa2 di dana, parah",1,negatif,0,train
+f2f71774a98c,"uninstall!!! padahal smartpay sudah di nonaktifkan, tetap saja membayar tanpa konfirmasi, aplikasi merugikan",1,negatif,0,train
+7bd461e21284,"saldo saya terpotong otimatis di dana udah 2x , gimana sih",1,negatif,0,val
+791ec233b80f,tidak muncul dana cicil padahal transaksi sudah 26 jt,1,negatif,0,train
+c54fc1554f94,"saya tidak bisa menggunakan dana cicilan, padahal sudah mencukupi umur dan tidak mempunyai hutang, tiap hari keluar masuk uang saya di dana sudah 10 juta tiap bulan, tapi belum bisa mendapatkan dana cicilan",1,negatif,0,train
+a96659623370,sangat kecewa karna atas dana cicil saya ga bisa,1,negatif,0,train
+61a828485ef3,sekarang pake dana sering keluar sendiri,1,negatif,0,train
+6d7cdf9daca9,"banyak maling, cs nya juga ga guna",1,negatif,0,train
+bb61713a6f37,fitur semakin sulit bikin malas makainya,1,negatif,0,train
+f8f95be533db,sudah untuk login.. terkadang keluar sendiri,1,negatif,0,train
+0b52b3a86e7a,TF qris semakin sering tidak bisa,1,negatif,0,train
+6b0523c0fa92,"dana tidak mau Memperoses saldo yang hilang, apk maling, nggak pernah di bantu masalah tanggapan",1,negatif,0,test
+128a7d366224,"kenapa sekarang apk dana, uang transferan dari pihak lain ke rek dana pribadi sering ngga masuk ya? apalagi nilainya besar diatas 1juta Tolong penjelasannya",1,negatif,0,val
+5be81c34c618,iklan lu ganggu banget,1,negatif,0,train
+980895614de5,buruk sekali tiba tiba uang di potong. aku harap kalian berfikir lagi kalau mau apk ini,1,negatif,0,val
+48c08f519db1,"transaksi sering tagihan ngga ada masih nggak bisa make dana cicil, orang lain aja ada pinjol di apk selain dana bisa aku masa ngga bisa udah nungguin lama minjam kan dibayar ngga gratis juga hadeh",1,negatif,0,train
+72c14aa03dcc,gajelas bego,1,negatif,0,train
+f02b51f43e46,aplikasi gak jelas duit gua entah transfer kemna jangan download aplikasi ini duit gua ilang,1,negatif,0,train
+c3f9943455e4,saya isi pulsa isinya di proses terus menerus ajuin refund juga gabisa asisten juga bot gada yang manusia kalian semua balik gopay aja,1,negatif,0,train
+5a8c59b9f648,"dana cicil sering di gunakan bukan bertambah limitnya malah di kurangin, dasar babi.",1,negatif,0,train
+bac636b32ec8,"Aplikasi kurang aman, saldonya tiba tiba hilang sementara kita tidak melakukan transaksi apapun",1,negatif,0,train
+385a40d85e4e,Kenapa saldo dana bisnis saya terpending biasanya bisa langsung di tarik jadi saldo dana,1,negatif,0,val
+f37651e98a60,"Qris saya bermasalah dan tidak ada bantuan yang jelas dari pihak Dana nya. Team service sudah mengabari kalau qris saya sudah siap tetapi saat saya ingin mencetak nya yang saya dapat malah "" Fitur ini belum bisa di akses, mohon tunggu sampai akun bisnis mu aktif yah"" padahal saya sudah verifikasi ke system bahkan sudah diterima. tapi qris saya malah tidak bisa di cetak, saya sudah meminta bantuan DIANA tetapi saat ingin mengupload file malah error dan tidak bisa mengupload. pelayanan buruk 🙏🏻",1,negatif,0,train
+d6207b4224f4,kenapa saldo yang di kirim ke saya ilang ya kan udah ada notif berhasil mna bner lagi nomernya juga,1,negatif,0,train
+ee7ae0976ced,"parah banget aplikasi ini, kita gak pake dana cicil tapi uang kita tbtb ke potong dan aplikasi gak bisa kembalikan uang kita, kecewa banget",1,negatif,0,test
+dd97a5dc030f,kenapa aktivitas ga bs di buka2. trs kl tf ke e wallet jg gt. keseeel,1,negatif,0,train
+565ebecda6c2,sekarang buat bukti tf loading terus,1,negatif,0,train
+8b4ecc1c0e37,saya sudah melunasi dana instan tanpa terlambat tapi kenapa saat saya mau menggunakannya lagi tidak dapat mencairkannya. apakah krn sekarang sudah diambil alih oleh ada kami. maaf saya sangat kecewa mengunakan dana. selama ini gak pernah ada kendala,1,negatif,0,train
+4a63f8b3bbd9,"Sampai ulasan ini terbit, mungkin saya tdk akan lagi menggunakan dana. Aplikasinya lemot banget, saldo saya hilang, meski bukan termasuk jumlah besar, tapi jika sudah hilang, itu berarti aplikasinya sudah tidak aman lagi digunakan. Mau cek data transaksi, malah nggak bisa2, loading terus. Malah tidak bisa dipake transfer ke e-wallet lagi. Pernah juga nggak bisa dipake transfer ke rekening bank baru, hanya rekening bank yg pernah digunakan. Mending pindah ke apk yg lebih bagus deh, bye DANA!",1,negatif,0,val
+f62d3fe0c6bd,aku udh update kok malahan ga bisa beli paket data a,1,negatif,0,val
+ba4126b926b6,"hampir 1 thn limit mentok 100rb , kapan naik nya mending pindah aja dah",1,negatif,0,train
+c2fabc337061,"dua kali kejadian terpotong transaksi oleh melolo short d, padahal di cek di semua akun tidak ada history pembayaran maupun tagihan dari goggle dan tidak ada langganan ,padahal juga sudah beli proteksi dana dan di menu Diana malah gak membantu dan respon nya buruk",1,negatif,0,train
+01609920297b,gk bisa aktipin dana cicilan,1,negatif,0,train
+af99a1caae15,yang bikin aplikasi ini tolol muka lo aja sini gua jual setiap hapus dana mau masup lagi harus pripikasi wajah,1,negatif,0,train
+415e92f3da93,"mau bayar listrik jaringan gabisa aneh, uang masuk bisa",1,negatif,0,train
+850d7bae0905,"duit saya di ambil oleh Gugel play tanpa konfirmasi dari saya, dana banyak jugak curhatan kawan2 klo mereka2 pernah mengalami nya...",1,negatif,0,train
+5ec93d9fe306,mohon perbaiki dana cicil saldo dibekukan sementara,1,negatif,0,train
+4eea46d56169,"Susah sekali verifikasi wajahnya, sampai haris berkali kali",1,negatif,0,train
+1b471ea2e6b6,min sistem dana lagi bermasalah kah tadi saya jam 3 dapet voucher emas dari danapoly udah di tuker diamond nya berkurang voucher nya gak masuk dan tadi jam 7 saya tuker saldo dana yang 11rb dengan diamond danapoly sama diamond nya berkurang saldo dananya gak masuk gimana min koh makin gak jelas sistemnya gimana nih..,1,negatif,0,train
+d730ea92dbce,"keamanan konsumen tidak dijaga, uang saya hilang terpotong tiktok coin recharge tanpa ada notifikasi lagisaat proses transfer.. kenapa pihak dana tidak bisa mencegah scam seperti ini ? atau ada kerjasama? ini semua murni kesalahan kalian tidak ada konfirmasi kembali saat terjadinya transaksi langsung seperti itu...",1,negatif,0,test
+7f3dcaf6473a,"ini kalo bisa kasih rating 0,5 Bintang udah gw kasih, masa make apk ini bertahun tahun engga bisa aktifkan dan cicil, udah diaktifkan mulai dari 2025 dan masih disuruh nunggu, terus waktu chat layanannya malah pelayanan nya buruk engga responsif banget nih apk saran aku sih perbaiki dulu sistem kalian lalu cara kalian melayani customer juga ya",1,negatif,0,val
+0a3524d7ab7d,fitur my bill sering narik otomatis sendiri,1,negatif,0,test
+16650d10b4c0,Di Suruh Perbarui Data tapi kaga muncul2 kolom pembaruan data Dan Ada beberapa menu yang ga bisa dibuka,1,negatif,0,train
+68b8b3ad38cf,kak saya mau melaporkan saldo saya yang hilang kemaren 50 ribu sekarang transaksi 30 ribu aja hilang 10 ribu gmna pihak dana mau bertanggungjawab,1,negatif,0,val
+523385c09df4,kenapa si dana ini banyak error nya??? jaringan bagus penuh selalu drama mulu kalo mau login dan transaksi!!!!! perbaiki lah dari kemarin2 kek gini terus!!!!!,1,negatif,0,train
+377981f872d9,"awalnya saya nyaman pakai aplikasi dana karena sangat membantu saya untuk transaksi online, dan kenapa saat ini dana cicil yang sudah saya bayar, malahan ada tagihan listrik baru yg tidak saya lakukakan dan saldo saya berkurang anehnya di riwayatnya tidak ada, dan ada lagi tagihan lain yang ga jelas. saya complain ke cust servis malah disuruh kirim video selfi saat mengedipkan mata, aplikasi saya aja ga jelas malahan suruh kirim video selfi.",1,negatif,0,train
+c284c0c795ec,dana cicil sm dana bisnis nya ngebug layar putih di update malah gbs transaksi..,1,negatif,0,train
+14a8a35839fe,Aplikasi DANA Sangat tidak aman tiba tiba saldo saya hilang di sedot otomatis sama tiktok coin Recharge dana ga aman,1,negatif,0,train
+138f140b3e86,limit dana cicil sayakno di bekukan. emng saya telat bayar tapi saya sudah tingkatkan transaksi ttp aja ga bisa. tolong knp dan bantuan nya,1,negatif,0,train
+c2f6b2f072d0,"pkai aplikasi dana sy sangat senang,jrg ada iklan,pmbyaran lwt dana cepat.",1,negatif,0,val
+2705d61da158,"gua ga ngapain"" trus isi dana 50k malah ilang dana nya tinggal 1k taik ini dana anj",1,negatif,0,train
+892ae8eb273c,"kocak,padahal uda nuker voucher pulsa 11.11 malah di kembalikan padahal saya ga minta dikembalikan",1,negatif,0,train
+b03e965828a1,"tiba tiba ada tagihan di dana cicil, padahal saya tidak pernah memakai dana cicil saya",1,negatif,0,train
+823e4d30c135,terlalu rumit klo ada masalah dan ga aada solusi masalah dana cicil yg di bekukan,1,negatif,0,train
+944479b81fa3,pengguna lama gabisa aktivasi dana cicil lawak ini ewalet,1,negatif,0,test
+70c59ab5ccf5,di jaringan yng kurang memadai dana sangat berat untuk bertransaksi,1,negatif,0,val
+c4a2a2cb02d7,Sangat membantu,1,negatif,0,train
+dfa46fbe689f,"sumpah kok load lama bgtt padahal jaringan stabil,,",1,negatif,0,test
+497ddf84ab02,"alur tidak jelas. app berat edit: chatbotnya performanya buruk. rage bait, tidak paham konteks",1,negatif,0,train
+b1f5c7455c83,sulit untuk login ini dana erorr,1,negatif,0,train
+d40b324a3dc5,kk bantu saya untuk masuk ke consenter pusat bantuan terkait dana,1,negatif,0,train
+ae504dd25aa8,"Jangan pernah menggunakan aplikasi Dana ini, Saldo tiba-tiba hilang tanpa membuka Aplikasinya,, terus apa gunanya Pin/kode kalau uang bisa hilang tanpa ada persetujuan transaksi.??",1,negatif,0,train
+325a453d207e,sering error gimana sih petbaiki lah mau narik saldo dana bisnis ga bisa maduk malah error mulu,1,negatif,0,train
+0ce286e9460d,posting,1,negatif,0,train
+ba574d8a40bf,kenapa dana saya tidak bisa dibuka klo buka apk dana otomatis keluar,1,negatif,0,train
+2f6c0f3e8df1,apakah bisa akun yg di hapus bisa kembali lagi?,1,negatif,0,train
+d07c4ef321b6,tolong dong dana cara kerjanya jangan lemot! susah banget dapetin kode otp juga. padahal kuota baru di isi. bahkan pake wifipun sama ga muncul kode otpnya. update CS DANA nya jangan bot. tidak berguna kalo bot! diana adalah bot yg tidak berguna.,1,negatif,0,train
+338891269204,aplikasi ewalet paling ngeleg padahal sinyal bagus ga bisa transaksi dengan alasan banyak pengguna yang sedang transaksi,1,negatif,0,train
+d054e0624e94,"udah 4 tahun pakai dana,,,kita isi saldo gagal karena limit dan pihak yang transfer mau lihat mutasi nya,,,dan saya cek pesan soal isi saldo saya yg gagal malah dilempar ke cs bot. mengecewakan. BUAT YANG LAIN PINDAH KE GOPAY / SEABANK AJA DANA UDAH GAK AMAN.",1,negatif,0,test
+35028b079d49,terbaik apanya ad modus yg ngambelin saldo gw setiap ngisi udh habis,1,negatif,0,test
+0676eaa8ef38,"di sediakan dana cicil tapi gak bis adi gunakan, auto uninstall, lagipula apa2 adminnya mahal, gak layak kasih bintang",1,negatif,0,train
+91148a9cfaf2,tolong lah saya mau login ke akun kenapa gk bisa sendangkan ini akun saya .knp tidak cocok,1,negatif,0,test
+b437a14802a3,kurang asik akun dana saya tidak bisa mengajukan dana cicil,1,negatif,0,train
+68a10d56cdcc,"sangat tidak rekomendasi...dana cicilny tidak bisa di pakai....di bekukan... padahal udah GK punya hutang...hapus data,pindah ke ovo....",1,negatif,0,test
+200ff5df402a,top up gak masuk uang hilang. padahal sudah bener nomor dan namanya akunya,1,negatif,0,train
+63e06e730fc5,no wa saya sudah hilang dan tidak bisa login harus pakek otp sedang kan no wa saya yang lama sudah hilang. saya sudah konfirmasi pada lihak dana tidak ada silusi gimana ini woii,1,negatif,0,train
+2e3763944753,knp saya ketika ingin mengambil uang di dana goals TDK bisa di ambil terus,1,negatif,0,val
+09f5b4296e8c,setelah di uninstal. lalu instal ulang. malah sudah tak mau terbukA. apa itu,1,negatif,0,val
+fe2bb1421260,aplikasi kontoll aplikasi ngentott udah 2 bulan dana cicil gua tetep dibekukan sementara ngentott,1,negatif,0,train
+bc41bbfe5075,ngga bagus banget uang aku tiba tiba langsung hilang ngga tau kemana,1,negatif,0,val
+a894f1cd90e0,kenapa gak bisa ke buka dana nya pdahal udah premium,1,negatif,0,train
+10a5edf16958,"apk nya berat, susah muncul tombol payment saat mau qris",1,negatif,0,test
+4bf1faa634be,dana kntol jaringan 4g ga bisa masuk benerin tuh server nya anjg,1,negatif,0,val
+f08f2f6c388b,"dana saya terpotong secara tiba-tiba dan tidak ada pemberi tahuan dari pihak dana, atau disuruh memasukan pin atau sandi, apk rusak gausah diisntsl ni apk",1,negatif,0,train
+632e8b764d7f,dana bantuan,1,negatif,0,val
+c64b0d993cee,apk dana udah mulai meresahkan awal nya bagus ada dana cicil nya tapi sekarang udah gak bisa di gunakan limit nya di bekukan padahal gapunya tagihan apk dana udh gabisa di bikin dana darurat,1,negatif,0,train
+5ff72b6190e3,dana susah di buka,1,negatif,0,train
+b59197a18e5e,"tolong update lagi, sekarang mau beli token listrik pas pembayaran langsung blank hitam",1,negatif,0,test
+8c1f3436d54d,apk sampah,1,negatif,0,train
+acfcb97859d9,Kenapa apk dana sekarang sering gagal setiap awaq mau kirim uang lewat qris? Semakin lama koq makin gak nyaman pakai apk dana ini,1,negatif,0,val
+88431cfa7f0b,"fitur dana instan cuma hiasan aja tidak bisa ajukan, gagal terus. live chat juga bot/AI",1,negatif,0,test
+3432c0c71b1f,MAKIN PARAAAHH!!!,1,negatif,0,val
+201320b29754,lemot bgt gatau knp,1,negatif,0,train
+3f860a55f0db,lamaaaaaaaaa,1,negatif,0,train
+1e0b57eed1ad,"saya kecewa berat,orang sebaik ini,saya di buat menggu aktif dana cicil,padahal saya bayar tepat waktu,saya juga sering jual beli dana.apa jangan jangan dia yang bagian aktif/nonaktifkan dana cicil gak bisa kerja,gak bisa nilai orang,tolong perbaiki otaknya dia.supaya bisa nilai orang baik kembali dllnya",1,negatif,0,train
+a60ee9a4972d,aplikasi ini masih terlalu jelek soalnya banyak orang yg tidak berlangganan tetap dipotong otomatis tanpa sepengetahuan 👎🏻,1,negatif,0,val
+79396f79d922,"mohon bantuannya dong,kok pas masukkin nomor akun dana malah di suruh update,padahal aplikasinya udah versi terbaru,pas di ulang terus menerus malah di suruh coba lagi besok,tolong dong pihak dana soalnya mau transfer kebutuhan",1,negatif,0,train
+93a3c3675c2c,Tolong dong dana istan sama dana cicil ku aktipkan lagi,1,negatif,0,train
+4ff71bfe24d3,entah gimana uangku hilang 49.000 tampa sebab,2,negatif,0,train
+2a5fd2899347,dana cicil ngk bisa di pake padahal sayh penguna lma,2,negatif,0,train
+8c145f632d99,karna aku GK bisa lagi Makai dana cicil,2,negatif,0,test
+1fe71f723a60,"skin pokemon tidak full screen, hanya atas dan bawah saja kayak percuma dapet skin juga kayak di bego-begoin",2,negatif,0,train
+96790028ab50,"knp ya dgn dana saya tidak bisa buka data dan pulsa,dan saya tidak bisa membeli apaa pun GK bisa kebuka,",2,negatif,0,train
+62d6f5f7c0fc,fitur danacicil belum bisa diakses Ajja pada hal pakai dana udah lama,2,negatif,0,val
+4a02a33cce4d,apa ini dimana yang katanya saldonya di kembaliin? di kasih nomor laporan aja tapi ga di kembalikan? ga ada tanggung jawabnya gak jelas bodoh gak usah di download banyak masalahnya apk nga setelah di update malah gak jelas semua,2,negatif,0,train
+9131ce639226,dana cicil tidak bisa,2,negatif,0,val
+b66d538452e0,bnyk bug,2,negatif,0,val
+d158afd2f874,tolong dong apk dana ini masa udh versi 11.11 klo d buka mala mental,2,negatif,0,val
+a8a2e8fca9e0,sampai saat ini saya tdk bisa menambahkan credit card knp?,2,negatif,0,train
+ab67fe1d500d,"sekarang dana sudah paya masuk ke akun lama,otp nya harus dari Gmail lah,tapi gak dikirim"" kode nya",2,negatif,0,test
+7889fc0e6aff,punya gua gak ada dana instan blum tersedia min,2,negatif,0,test
+752d91b55c7c,sering maintenance,2,negatif,0,train
+f21618febc04,"kok aplikasi dana ku banyak yang ndk bisa dibuka picturennya, aku mau chat ke diana pun ndak bisa. tolong pulihkan lah",2,negatif,0,train
+6520df459eb3,hapus otomatis pembayaran langganan,2,negatif,0,test
+5e79f35bb5ea,kenapa fitur dana bisnisnya lemot terus padahal sinyal bagus,2,negatif,0,train
+b2893a78a866,terimakssih dana,2,negatif,0,train
+423941bab333,"kenapa akhir2 ini tiba2 saldo 0 ya? hp harus d restart dlu baru balik lagi, ga jelas bgt. chat sama diana samsek ga membantu",2,negatif,0,train
+717773fb97c2,"Qris susah dipake dihp saya. Malu sama merchant, mau bayar gak bisa dipake. bersyukur dapat gratisss barang yg mau dibeli.",2,negatif,0,train
+bb6b19461cbb,dana cicil tidak bisa di gunakan padahal limit saya aktif.. setelah bayar cicilan dana cicil nya tidak bsa di gunakan lagi,2,negatif,0,train
+3f2a42cbf316,baru belom ada 2 bln pake aplikasi ini masa TF ke rek biaya 3rb ya. cepet amat naiknya dari 500 langsung naik ke 3rb biayanya.,2,negatif,0,train
+e36e7fcb71cc,"pake voucher dana,malah ga bisa kepake",2,negatif,0,train
+d546d882f9bf,"jujur customer service dana busuk bgt. udah bolak balik lapor ke diana/cust service tapi jawabannya muter muter gajelas, gak benar benar diproses, kata gw mending dana benerin customer service dlu dh busukk.",2,negatif,0,test
+3624f1cac35c,jika aplikasi DANA memberi servis yang baik itu keharusan.. namun jika aplikasi DANA sering melakukan pemotongan saat Transaksi...itu sangat memberatkan..,2,negatif,0,val
+5f5ab69707a1,"sudah upgrade jadi dana premium tapi tetep aja ga bisa bikin qris, malah disuruh upgrade lagi, gimana sihh",2,negatif,0,train
+80abc4a5c28f,dana sungguh membantu tapi dana cicil gak bs d buka,2,negatif,0,train
+e68157f15fdc,tolonglah padahal ga mau top up game lagi kenapa otomatis ketarik saldonya pepek,2,negatif,0,test
+70983cb90e18,tolong balik kan dana saya yang sudah terpotong Tampa kompir Masi saya,2,negatif,0,train
+0b9228a09ee0,"aplikasi nya lemot. buat tf ke bank atau buka riwayat transaksi. selalu berhenti, muter, loadingnya lama tertunda. dipakai buka app video tetep jalan lancar jd bukan alasan sinyal ya.. krn sdh pakai kuota atau wifi tetap lama.",2,negatif,0,test
+7a21b4925efe,suka eror bikin deg degan,2,negatif,0,train
+edba189e8080,kenapa dana instan saya kok tidak tersediA,2,negatif,0,train
+1162ceac990f,"sangat aneh, ada pembayaran yang tidak dikenal/ tagihan, tiba tiba ada notifikasi transaksi berhasil, tidak meminta izin atau apapun itu, maksudnya gimana? setidaknya kasih pemberitahuan bahwa dengan saldo segini misal, lalu ada tagihan yang mungkin perlu dibayar, agar tidak terjadi kesalahpahaman. ini nggak, tiba tiba aja dana kesedot tanpa adanya pemberitahuan/ pemasukan pin, banyak orang yang pindah dari dana ke aplikasi lain dikarenakan hal sepele seperti ini, perlu di perhatikan lagi",2,negatif,0,test
+ed4f2c26cbe0,"kenapa dana tdk bisa di gunakan,. dan aq hapus lalu aq download lagi,. gak bisa masuk.. padahal masih ada uangku di situ.. apakah bisa di jelaskan ??? apa memang masih eror??",2,negatif,0,train
+9e144192787a,aplikasi erorr,2,negatif,0,val
+905d65cf310f,"kenapa gabisa tf ke gopay atau ke bank, padahal uda upgrade bolak balik tapi tetak gabisa, jadi makin ribett",2,negatif,0,test
+0c130624cfd1,"setelah update Bikin Risih saya karena adanya anjuran cicilan kek nya maksa banget biar kita ambil cicilan untuk setiap transaksi pembelian pulsa,lampu dll. tolongg hapus aja itu bikin dongkol",2,negatif,0,train
+0693a09bba76,"saya sudah login dana deals 7 hari, untuk dapatkan hadiah saldo 5000. tapi tak pernah masuk sampe sekarang .dari 22 Oktober sampe 31 Oktober, tgl 25 dana deals sudah tidak ada saya liat , jadi sekarang jarang pake dana lagi semenjak di bohongi seperti itu.",2,negatif,0,test
+1f630b3f2dae,Sangat bagus,2,negatif,0,test
+01154142bfa3,uang saya hilang,2,negatif,0,train
+d5887b7bc107,kenapa dana cicil ku tidak bisa di aktifvikasi 😡,2,negatif,0,train
+e88f191768fd,dana sekrang gila saldo 1.499.000 hilang dengan sendirinya koplak ajier,2,negatif,0,train
+7da5999177a1,tapi syng ad batas maksimal transaksi app serupa ada batas max tapi tak serendah dana,2,negatif,0,train
+1527e9bf4e99,gua mau isi saldo 10 jt gagal terus kenpah jir padahal limit gua kosong,2,negatif,0,test
+2439013126f8,dana ga aman banget masa bisa login di hp orang lalu buat apa verifikasi wajah kalo di hp orang akun kita bisa login terus akun saya hilang parah sii,2,negatif,0,val
+f910cb5cccaf,"23.55, ga bisa transaksi buat topup ke ovo.",2,negatif,0,train
+99f86a933c06,dana sy gak bs terbuk,2,negatif,0,train
+7f013b2b63fa,"kenapa saya belum mendapatkan email persetujuan penghapusan akun, ini sudah 1bulan setelah saya mendaftar kan penghapusan akun. tolong bantuannya, dan akan saya perbaiki penilaian bintangnya, jika hapus akun di setujui",2,negatif,0,train
+69212a2b463c,monyet,2,negatif,0,val
+db8a14be2c5b,"aplikasi lumayan, cepet buat transfer uang tapi lambat waktu proses dan juga waktu upgrade ke dana+ itu error mulu, padahal saat saya sentuh udah teridentifikasi dana+, jelek bet sumpah",2,negatif,0,train
+f8101bd37de7,ok,2,negatif,0,train
+3eea9f030dda,kalau ganti hp ribet verikasinya.,2,negatif,0,train
+bd1bae6a43a4,sudah di lunaska Semua cicilan malah tidak di kasih pinjam lagi capek pake dana,2,negatif,0,train
+c34a0e72e456,proses mendownloadnya lama,2,negatif,0,train
+d51495f2ad43,hebat,2,negatif,0,train
+0d9c411888fa,"tiba-tiba banget ada tagihan dana cicil padahal gak pernah pinjam, saldo juga dipotong otomatis dan tagihannya gak bisa di hapus. sangatttt kecewaaa",2,negatif,0,train
+e7b7801b49b8,mengapa saya tidak dapat menarik penarikan bonus berupah uang untuk di tarik ke dana saya apakah ini permainan boong,2,negatif,0,train
+67279f38bab0,"sekalinya ada dana cicil,,limit ga pernah bertambah padahal ga pernah telat",2,negatif,0,train
+cd4547e4ee00,dana hilang sendiri sekitar 266,2,negatif,0,val
+2733afa8e14a,gabisa scan,2,negatif,0,val
+50f0ae9a20ab,dana jangan bikin ribet dink ga beli pulsa ko harus bayar tagihan pdhl ga neli pls jd k klik byr,2,negatif,0,train
+f498059338e9,tbtb mau kepotong duit,2,negatif,0,train
+b2870f56a649,dana sekarang parah tagihan udah lunas gak punya cicilan.. kenapa ya dana cicil saya dibekukan..,2,negatif,0,train
+4751bba4832e,e a ep 1 w mauedding WA drW,2,negatif,0,train
+90867e9e90fc,"sebenernya membantu banget sih, cuma knapa udh 1 bulan ini gk bisa buat beli pulsa, top up shopee pay, cek aktivitas semua loading muter mulu. udah dibersihkan data trs uninstal dan download ulang login ulang tetap aja gk bisa.",2,negatif,0,train
+50d77c12d11e,mantap,2,negatif,0,val
+9517ea068016,kok ga bisa transfer yaaaa??? gagal mulu dari tadiiiii.,2,negatif,0,val
+41a9fa1d1088,"maaf admin ... kenapa di dana saat mau digunakan untuk beli kuota,pulsa,,atau pulsa listrik,,kirim uang selalu gak bisa dibuka ... eror ... padahal sudah di update... mohon diperbaiki ya",2,negatif,0,train
+a57025f5af1b,saldo suka berkurang padahal gak dipake,2,negatif,0,val
+e30c88031d76,semua fitur bagus... hanya saja kebiasaan yg sering terjadi pada fitur dana cicil... sudh di lunasi sebelum jatuh tempo malah tidak bisa di gunakan hampir 1 bulan tidak tersedia tapi fitur dan saldo ada... guna nya buat apa KLO ga di bisa di gunakan... percuma donk saya jaga akreditasi pembayaran tapi fitur ga bisa di pakai LG... selalu bgini malah skarang di bekukan limit nya padahal sudh di lunasi... parah,2,negatif,0,train
+ae47a4b27f9f,uangku hilang1. 000.000 ini gimana bisa di ganti gak gak dikit lo,2,negatif,0,val
+e0d00b52b44b,halo selamat malam kenapa kan dia mau kirim nomor ke email tapi nama emailnya beda bukan aku kenapa ya,2,negatif,0,train
+c6343516651b,sering error ( gangguan ) saat urgent mau transaksi eh dana notif mengulang2.bahaya uang bisa terkirim berulang!,2,negatif,0,train
+270d879ff186,lelet sekali jlek mnjengkelkn apa sayh hupus,2,negatif,0,train
+43531f0c5b04,"pembaharuan yang terbaru bikin transfer susah, menu kirim setelah memasukkan nominal tidak muncul",2,negatif,0,train
+e112c73a8e75,uang kejebak di akun dana yang mati nomer sudah tidak aktif dan lupa pin gabisa di ambil untuk memcoba login susah apakah masih bisa kasih solusi? mencoba cht diana tapi tidak jelas dan yang hanya bisa di lakukan di ikhlaskan adeh,2,negatif,0,train
+42637e39f865,dana cicil harus menunggu,2,negatif,0,test
+2aa3cf7c0142,aduh gimana ini masih gk bisa masuk ke aplikasinya😔😔😔,2,negatif,0,test
+fad72c564844,semenjak di update dana ngk bisa ke premium pas mencet upgrade premium malah loading nya lama selesai loading tetap ngk mau macam mana kita masukin data ktp kalau dana nya ngk mau,2,negatif,0,train
+70f62015b292,"Apani bgst, dana gua ketarik semua sama play store tanpa persetujuan gua, balikin dana gua anj apk ga aman nih",2,negatif,0,train
+701f0affe7a6,kesel udah beberapa kali sering login ke dana tp harus verifikasi muka tp pas verivikasi di suruh kedip udah kedip tp sistemnya kaya ga berfungsi KESEL,2,negatif,0,train
+222eb83aaa82,apliksi ga jelas dana cicil dari dulu ga naik naik limit nya sialan,2,negatif,0,train
+4f8aaa46df89,Kenapa dana cicil saya dibekukan sementara padahal tagihan sudah lunas semua aneh kan,2,negatif,0,train
+526b5b24c241,tidak bisa memakai dana cicil payah,2,negatif,0,test
+c3080cccb1b2,"aktivasi dana cicil gagal terus, padahal pengeluaran tiap bulan di atas 5 juta terus",2,negatif,0,train
+0bd735a7ccf5,konyol gk usah mempersulit anj kalo mau bayar atau beli skin game pembayaran di tolak pembayaran di tolak konyol terus ini gmana duit gw di Diemen di aplikasi konyol satu ini nj mending gw pindah ke gopay lol,2,negatif,0,train
+b9be20b9e3c8,anjayyyy baru aja di krm tmn 20rbu tinggal 8ribu makin gila skrg aplikasi dana,2,negatif,0,test
+26017366b976,dana g aman gampang kena hack,2,negatif,0,train
+075dddec28a5,skin skin sgala. bikin berat di hp tau!!!,2,negatif,0,train
+9fdaa6e8dbca,Saya kecewa karena saldo DANA saya terus terpotong biaya admin.Mohon diperiksa dan diberikan solusi agar saldo saya tidak terus berkurang. Saya berharap DANA dapat memberikan pelayanan yang lebih baik dan transparan mengenai biaya administrasi. Terima kasih.,2,negatif,0,train
+a9e56341ff92,kecewa dana cicil d beku sementara,2,negatif,0,train
+10c5c427b5b0,knpa apk dana saya gk bisa nerima teransferan ya,2,negatif,0,train
+37d094c74e7e,sering eror,2,negatif,0,test
+811e36be9258,kena potongan wae,2,negatif,0,train
+dac470db3f60,transaksi nya enggak bisa di pakai,2,negatif,0,train
+b23b89adc8b0,sering ga bisa ngirim. bnyak sekali kendala nya. apk sering bermasalah,2,negatif,0,train
+d201a1a7da77,gak bisa ngegunain dana cicil,2,negatif,0,train
+8807e3a9f9b4,eror terus bilang maaf sedang bnyak yang bertransaksi mohon menunggu sebentar... kalo gak gitu maaf jaringan anda sedang tidak stabil padahal ya lancar2 saja buat youtube...,3,netral,1,val
+af259aba98f0,"tolong pihak DANA, ada in DANA cicil diakun saya, saya bingung kalo akhir bulan saat token habis atau ga punya pegangan buat uang bensin",3,netral,1,train
+3a87f5c58ba2,"Duhhh kesel pake baaangeeetttlahhh udah bihapus didownload lg tetap ja gk ada gunanya, masih gk bisa buka menu pulsa&data, klo bgni terusss bisa bisa no hp aku bisa hangusss bos 😪",3,netral,1,train
+6d683afdb2a3,tidak bisa dana cicil,3,netral,1,train
+a09256a61f44,"Dear DANA : Iklan lu jangan pake AI ,jangan keliatan kek buzzer tolol nya pemerintah pake AI keliatan banget kisminnya gapunya ide buat bikin iklan",3,netral,1,train
+42b11bcb63e1,knpa saya tidak bisa dapt dana cicil,3,netral,1,train
+1935218b0b1e,ko aplikasi dana yah ga bisa terbuka malah kembali mulu,3,netral,1,train
+491a690f1a77,"Admin saya saran, untuk bebas biaya mdr qris merchant mohon tetap di lanjutkan terus.. sekarang saya tdk pake qris dari dana bisnis lagi untuk menerima pembayaran karna sudah kena potongan untuk transaksi diatas 500.000.. tetaplah konsisten dengan program Qris dana Bisnis yg free MDR 0% untuk membantu umkm bertumbuh",3,netral,1,test
+2037d250a624,bagus,3,netral,1,train
+e60894e1505a,"Saya sudah melunasi tagihan dana cicil tapi dana cicil tidak bisa di pakai lagi, tulisan nya di bekukan sudah satu bulan parah banget, parah",3,netral,1,train
+bbf84fac0fc9,"limit cicilan 100ribu suruh buat blanja dpt apaan 100ribu,dana instant belum bisa di pakai akun dana sudah premium payah dana",3,netral,1,train
+fec72a6f20ba,"saya gabisa buat dana bisnis, padahal saya sudah premium kan dana saya. tolong segera perbaiki dana bisnis saya karna saya ingin gunakan qris dana bisnis tersebut",3,netral,1,train
+27dde7c70ab7,"kenapa saya jadi tidak bisa melakukan penarikan dana instan, sebelum nya lancar ajaa",3,netral,1,train
+874a0e332d50,"kenapa ya fitur dana instan dah keluar tapi belum tersedia padahal saya pengguna aktif ber tahun"" dan dana cicil seaya bayar tepat waktu terus Nama Dana Xnamax",3,netral,1,train
+eccdbcf55df3,sangat puas,3,netral,1,val
+3d85cdf8b09e,setelah pembaharuan malahan tidak bisa di buka.. kusut banget asli hadeuh mencret lah.. log in malah mental mulu,3,netral,1,train
+6caea0c653d8,"sibal ngelag mau bayar nggak bisa.,.. terlalu sering lag",3,netral,1,train
+9049713c420f,"oke si, tapu suka bug di bagian saldo",3,netral,1,train
+59f952192008,Kerja,3,netral,1,test
+49d46125d6f2,mudah retas akun,3,netral,1,train
+b925db35f389,pengambilan dana gopsy pakai ATM bersama cara dana masuk dengan lengkap alamat email anda KTP.,3,netral,1,train
+c0880282f218,bisa minta tolong hapus data pendaftaran dana cicil karena saya di luar negeri karena saya salah ngisi saya minta tolong bantuan nya🙏🙏,3,netral,1,test
+3eb13b9b20cb,lumayan baik,3,netral,1,train
+bbd86d5c13e9,dana pelit dana cicil tidak pernah aktip,3,netral,1,train
+e81cab2fb184,"Hai kak ini gimana yaa dana saya, kok ada kendala saya nggak pakek cicilan kenapa tiba tiba uang saya di potong tagihan, padahal pas transaksi saya bayar lunas malah uang saya kepotong, saya chat diana malah jawaban nya nunggu, ini masalahnya bukan uang saya kak, nggak ada tangguan jawabnya",3,netral,1,train
+4ae89cdcb97a,belakangan ini gak tahu kenapa aplikasi dana saya gak bisa di buka apa pengaruh ponsel atau knpa... padahal sebelumnya normal2 aj... jngankan sidik jari di buka aja gak bisa saya sampe stres...saya gak ngrti ig ...saya dah coba hapus data bahkan saya unistal trus download lgi hasilnya sama klo download bisa tpi gak bisa di buka seakan akan menolak,3,netral,1,train
+d0a9f346ff94,"jangan bayar listrik pake DANA, saya yang biasanya bayar cuma Rp 17.000 sampai Rp 25.000 /bln,bisa jadi Rp 40.000 - Rp 50.000 /bln disini. 2x lipat.",3,netral,1,test
+2f62263ee4c8,"kenapa saat saya transaksi di free fire suka ada bacaan, pembayaran di tolak?",3,netral,1,test
+d016f60c2e94,bagus sih fitur nya dan ya masih butuh perbaikan,3,netral,1,train
+56442c63c2a2,ini lg posisi kesel sama aplikasi ini udh berapa kali download gak bisa2 udh di instal langsung berhenti begitu aja paketan unlimeted jarigan 5g juga ada woy dana dari malam sampe jam segini makin gak jelasssssssssssssss loeee,3,netral,1,train
+071ba103a7d1,setelah di update ..malah ganguan banyak orang bertransaksi terus..,3,netral,1,val
+8782f3a50cbd,knp stelah di udate kok gak bisa dibuka apk dana nya,3,netral,1,train
+025f32032610,Hp saya tidak dalam keadaan root Poco c85.. kenapa terdeteksi root di aplikasi dana?,3,netral,1,train
+c2693136e1b8,"coba bisa kayak mbanking,, selang beberapa saat,, tiap mau buka butuh login ulang,, masukan sandi kalau ndak sidik jari,, pasti lebih aman. ribet sih tapi lebih merasa aman,, kalau ini sekali login,, coba log out,, begitu di konfirm login lagi langsung bisa login,, gak butuh verifikasi sandi atau sidik jari",3,netral,1,train
+343e438b9c24,bisa bisa nya di suruh pake dana premium+ gak bisa beli uang pas di tulis pembayaran ditolak karena saldo tidak cukup,3,netral,1,train
+681a97a8c71e,bagus aja,3,netral,1,train
+f1879963e5bb,bgus,3,netral,1,train
+442efc6c365b,"sudah di update tapi selalu keluar ,bertuliskan dana telah berhenti.. ini sya mau TF susah",3,netral,1,train
+45e4c53a4d3a,suka pake dana semua jadi mudah,3,netral,1,train
+57026d2e111c,sangat baik,3,netral,1,train
+de2aad286fe1,"tolong untuk bug nya dibenerin lagi, masa iya ganti pp malah ngestuck pp lama mulu, terus juga kalo ngehapusin kontak yg sering kita kirim dana tuh muter terus",3,netral,1,train
+cef89050b933,pak kenapa Dana ku susah buat di menu dana cicil saya ingin tahu sisa berapa tagihan utang saya,3,netral,1,val
+4f6ad6f8b930,"Kenapa nominal uang nya suka ngebug sih, padahal ada saldo nya tapi di situ nya tertera nol, di refresh beberapa kali tetep nol, bikin kaget",3,netral,1,train
+23373caa75a8,"ngk bisa dipremiumin pdhl udh ikuti cara yang ada di aplikasi nya/tertentu tapi tetep aja ngk bisa premium tolong perbaiki..jngan di read min tolong secepatnya..dan selain itu juga pengerjaannya dipercepat masa premium nunggu hasilnya 2 hari ngk masuk akall lama dan mana hasilnya ngk bisa,kayak gagal gitu..ini lagi nyobain lagi semoga premium nya bisaa oh iya min fitur2 nya suka ngeleg gitu udh aku refles in tetep aja ngelegg ini bukan sinyal tapi aplikasi yg bermasalah.",3,netral,1,train
+2cf20fac9c65,kurang bagus karena sering gangguan,3,netral,1,train
+8f14fbee7919,susah masuk ke akun jadi susah mau ngambil uang,3,netral,1,train
+14b0b9821768,hasil tf tidak bisa di bagi/ di kirim ke WA penerima. mohon maaf dan terima kasih,3,netral,1,val
+a38292dacf20,dana saya keluar2 sendiri. siap update dana ke 11 gimana ini,3,netral,1,train
+a66e0d1d939a,"aplikasi bagus banget,tp sayang dana instan nya gk bisa gunakan padahal byr selalu tepat waktu,jd percuma aj ad limit tp gk bisa di gunakan masih mendingan dana cicil nya",3,netral,1,train
+ced9f21b6f26,ada limit dana cicil tidak bisa di gunakan,3,netral,1,train
+fac2a0af0b22,Dana dompet.sangat cepat proses untuk kirim mengirim uang.,3,netral,1,train
+a7717ea9a2d5,cukup membantu,3,netral,1,train
+c576360b9e15,"ya pengalaman sebagai pejuang rupiah tanpa kenal hari dan tanggal merah,intinya mencari rejeki yang halal barokah.jd tukang pijat keliling.",3,netral,1,train
+8687c1d1258f,"kenapa sih aplikasi dana nya, login keluar terus",3,netral,1,train
+252774bbde6c,yasallam,3,netral,1,train
+42d8fd81f853,baguss,3,netral,1,train
+5d29c69fdc24,aplikasi nya buruk GK bisa di buka apalagi pas uang masuk GK ada notifikasi nya,3,netral,1,train
+61d1703351af,bagaimana cara agar dana cicil saya tidak dibekukan,3,netral,1,train
+a656bd442d52,saya setiap isi saldo kenapa selalu dipotong,3,netral,1,test
+d8799adb7362,Lumayan bagus! Hanya saja DANA playter nya tidak bisa diaktifkan,3,netral,1,train
+01c797e636a2,kenapa ya aplikasi dana saya slalu tidak di dukung oleh jaringan,3,netral,1,train
+40e5c68ffe58,kenapa dana cicil saya tidak bisa,3,netral,1,test
+8d3b3de1b580,makin sini makin eror sih,3,netral,1,val
+49a450e11a01,Halo tim customer service DANA Saya ingin melaporkan terkait fitur DANA CICIL pada akun saya yg saat ini *dibekukan/tidak dapat digunakan* Padahal seluruh tagihan DANA CICIL saya sudah saya lunasi dan tidak memiliki tunggakan saya juga selalu berusaha menyelesaikan pembayaran sesuai dengan ketentuan yg berlaku Mohon bantuannya untuk melakukan pengecekan pada akun saya dan memberikan informasi mengenai alasan DANA CICIL saya dibekukan Serta apakah fitur tersebut dapat dipulihkan kembali Jik,3,netral,1,train
+f9987381de36,tolong di ACC konfirmasi pengajuan pinjaman saya di dana cicil. soalnya udah saya ajukan malah di tolak. saya mau ajukan lagi semoga bisa🙏 Aminn 🤲.. saat ini saya kasih bintang🌟🌟🌟 3dulu nanti kalau berhasil saya kasih bintang'5 plus saya komentar yg terbaik,3,netral,1,train
+ffaca4b2eed4,bagusss,3,netral,1,train
+828e2b62cc3b,"kenapa dana gak bisa di buka, selalu keluar sendiri",3,netral,1,test
+69eeb564532f,3 bintang dulu kalo uda bisa dana instan nya baru saya ganti 5. oke..,3,netral,1,train
+4f2924f37e33,knapa si dana suka kluar sndri,3,netral,1,train
+0bd9068c223e,bagus ..cuma saldo pernah hilang sendiri tanpa ada transaksi..jadi penguna sangat kecewa,3,netral,1,val
+468f7e2202a0,lumayan bagus,3,netral,1,train
+9d035d0e5638,kecewa udah upgrade malah gk bisa kebuka,3,netral,1,test
+d2792a24dc52,knp ya aplikasi dananya kg bisa d buka y uda d dowlond malah balik lg k menu utama uda brp x d hapus downdlond lg tetap aja kg bisa d buka menu dananya coba kasih thu caranya knp kg bisa d buka k menu dananya,3,netral,1,train
+5f41cb7fc0f5,"FITUR SCAN QRISS untuk pengguna dana BISNIS belum Update,, jadi merchant bisa melakukan scan LANJUTKAN... saldo Dana Merchant,,sekarang harus nunggu 1 hari,{{dulu langsung masuk,}}",3,netral,1,train
+26dbe5a3db74,dana cicil saya tidak bisa di pakai,3,netral,1,train
+a5cc45de9d8f,kenapa aplikasi dana berheinti terus,3,netral,1,train
+cbf5b54c7ede,fitur dana cicil di perbaiki telat bayar udah ada denda masak masih di bekukak,3,netral,1,test
+f4eb77799532,udah dari lama diperhatiin kok suka susah ya mau liat riwayat. tolong segera perbaiki!,3,netral,1,train
+f6f77b56ee5b,Bintang aku kurangi karena dana cicil saya dibekukan,3,netral,1,train
+0d3f83e01277,mau bayar tagihan susah banget... aplagi mau pinjam,3,netral,1,train
+82eb64c113d6,lumayan,3,netral,1,train
+2f77a7f1228d,kasih bintang 3 dlu. fitur dana instan cuma pajangan doang.,3,netral,1,test
+988681e9aefe,"coba benerin dlu servernya, gw pengen verif di dana games buat top up gabisa bisa",3,netral,1,train
+e34a24afed0e,pitur dana instan sudah ada tapi belum ada limit kapan ya di kasih limit nya ni dah 30 hari pitur nya ada. lagian lancar terus gunakan,3,netral,1,train
+3f69b897fdf9,sangat profesional,3,netral,1,train
+21117094ee89,app nya bagus,3,netral,1,test
+304fbd318d30,Tolong Respect Lah Dana Cicil,3,netral,1,test
+7da957f5bda8,jadi,3,netral,1,train
+bc7614fd6abc,"setelah update, DANA kedetek root di hp saya padahal hp saya tidak diroot",3,netral,1,val
+affbb2315e6f,min knp di menu dana bisnis tema gx berubah jadi pokemon juga tolong dong diperbarui lgi,3,netral,1,train
+dfcceffb3117,oke,3,netral,1,train
+5776e0f24cb0,kn xxxbv nxbm ddnya mboh muonn rt komunitas ngv jnnr,3,netral,1,val
+c69d34ee1949,ini dana kenapa kok gak bisa cek histori dan live chat ke dana nya?,3,netral,1,train
+7de8215d1dad,Event Scam,3,netral,1,train
+f558496e4ee0,"pas mau nukerin dana point ke saldo malah error anj, pdhl udah pas jam dan tanggalnya, jaringan jg bagus udh pindah ke data ttp aj oon,",3,netral,1,train
+55914e48b8bd,sblum diperbarui ni app masih normal klo masuk. pas udh di update mlh aneh..stak di logo dana(diawal buka),3,netral,1,test
+3c24ea3beaf9,tolong di bantu aktifkan fitur dana instan,3,netral,1,train
+bfa3631bca9c,"naikin limit dana cicil nya dong, sama transfer ke bank 1 bulan cuman 10 kali gratis, kaya produk sebelah kalo bisa",3,netral,1,train
+aedf301e0bf9,Halaman riwayat transaksi nya loading sekali dimuat mau kirim bukti transaksi saja tidak bisa .,3,netral,1,train
+be90a65f05c3,"saya memohon kepada pihak dana agar mengeluarkan akun dana saya secara permanen,sebab akun dana saya terdeteksi judol jadi saya memohon sangat kepada pihak dana agar memberikan bukti bahwa.akun saya telah dikeluarkan secara permanen dan tidek melakukan lagi transaksi judol",3,netral,1,train
+9312fd66a545,"semenjak di update, aplikasi jelek bermasalah,ga bisa ke buka",3,netral,1,test
+688e8ee3eaa1,"akhir"" ini sering gangguan",3,netral,1,train
+e3c4a4146386,aplikasi ini kerak,3,netral,1,train
+5b1bdc5cc511,"saya merasa kurang puas,karna dana cicil tidak cuma 100rb,apa lagi dana pinjamannya kaga ada!!!",3,netral,1,train
+704e902feab4,"Bagus tapi kalo mau buat akun ribet banget dan tidak dapat SMS dari dana, semoga kedepannya bisah di perbarui",3,netral,1,val
+3a0b430e24d9,gimna cara membuka dana cicil min waktu itu saya salah memberikan KTP saya mau daftarin KTP istri yg blum ada limit nya tapi yg saya pakai KTP saya yg berlimit,3,netral,1,train
+4c0be29656f8,apgred nya lama bangat,3,netral,1,train
+a91db63d0fac,limit dana cicil saya sudah berbulan bulan belum juga tersedia,3,netral,1,train
+8a77fa71c28c,misi tema pokemon udah kelar ..malah gak ada 1 fun koleksi temanya ..??.. terlalu banyak update???,3,netral,1,train
+d2ec8c37684d,Dana cicil saya tidak bisa digunakan,3,netral,1,train
+447a92064cc1,keren,3,netral,1,train
+2969732c4b7b,"kok aplikasinya tidak bisa bukak bagian kirim,beli pulsa&tidak bisa di perbarui gimana nih,gmn bos,tlg di cek dox,",3,netral,1,val
+76a37b6ac422,lemot lemot,3,netral,1,train
+3349a7902374,ngebug Mulu nih aplikasi,3,netral,1,train
+5351267b4de8,kurangnya agent chat real-time agen AI tidak bisa menyelesaikan masalah. dan tolong diperbaiki setelah saya membayar cicilan Dana Cicil kok saldo saya dibekukan.,3,netral,1,val
+f206c9e3cbba,aneh di akun saya .dana cicil nya gapernah bisa di aktivas penguna lama dibilang belum memenuhi syarat.hadewhhh aneh bgt ini apk dana i,3,netral,1,train
+0681254793d1,"kenapa di akun E-wallet rekening DANA saya yang terdaftar nomor Hp, pas dibuka saya liat Profil saya kenapa Nomor saya tidak Aktif ada pilihannya",3,netral,1,val
+ed9d93eab73c,Bertahun tahun pake aplikasi ini. sekarang malah emosi. mau beli token gak bisa di buka menunya. mau liat aktivitas pun gak bisa jugak. hadeeehhh,3,netral,1,val
+6d0b7c19d081,"makin lama, semakin banyak potongan saat kirim dan terima saldo. padahal transaksi sesama dana tapi pakai potongan saldo.",3,netral,1,train
+efadae28aac7,"setelah saya upgrade ke versi terbaru, ketika membuka fitur aktifitas hanya keluar layar hitam",3,netral,1,test
+72dbc055efe0,bingung mau kemana di diana nggk ada buat ngecet nya kk mohon bantuannya di tidak bisa login,3,netral,1,train
+0945d1b30c64,"Dengan dana semua lebih cepat dan praktis,mantaap",3,netral,1,train
+e606a44a870f,okelah,3,netral,1,val
+d674834c7eda,"Tiap hari abdate trus tapi tidak ada gunanya fitur nya malah makin eror tidak bisa di gunakan, tolong untuk aplikasi dana segera di perbaiki",3,netral,1,train
+b46034c4b254,"makin lama makin gajelas, duit sering hilang kesedot paylater didana, pdhl ga pernah paylater apapun, udah ngajuin pengembalian krna emg gapernah paylater malah gbsaa",3,netral,1,val
+827e35d355ba,kadang lemot banget,3,netral,1,train
+5bdc3f0a628f,udah update premium tapi gbisa bikin dana bisnis?,3,netral,1,train
+77fe77958d19,lelet,3,netral,1,train
+147b3753f19d,oke sih aplikasinya,3,netral,1,train
+e913fa234cb0,"Setelah Top-up saldo tidak bertambah,dan tidak ada aktivitas.Tolong di perbarui aplikasi nya jangan membuat jadi rugi",3,netral,1,train
+c30916211a1d,"bagus, cuma setiap ada event kayak serba rp11 pas voucher dibagikan contohnya jam 12:00 pas sebelum event mulai eventnya masih bisa diakses pas udah mulai rebutan voucher jam 12:00 tiba tiba ada masalah error gak bisa kebuka hadehh",3,netral,1,train
+580b5b91f876,simpel,3,netral,1,train
+8632d3800c8f,ok banget,3,netral,1,val
+8ab93df1d635,kok dana cicil saya tiba2 hilang ?,3,netral,1,train
+2154851880d4,baik,3,netral,1,train
+99920f719b82,terimakasih,3,netral,1,train
+42961d0344c2,erorr,3,netral,1,train
+3e3341bd5412,"tingkatkan lagi ya keamanannya, soalnya dana ku tiba2 ada transaksi keluar yang tak di ketahui detail nya",3,netral,1,train
+08182e78ad1e,ya lancar,3,netral,1,train
+2f29cf1c5feb,untuk versi yg lebih lawas.,3,netral,1,train
+90ca180123f7,"Dana kenapa suka hlg2an trs ya saldonya, udh gtu ga beli pls apa2 tiba2 saldonya hilang mending hilang cicilan pula, ditmbh Ada potongan otomastis aneh, chat customers service nya ga pernh nyambung apa yg di bahas, jawabnya apa...",3,netral,1,val
+001ffc4f55e0,ini dana kenapa ko sering bag ga bisa liat aktifasi,3,netral,1,train
+078181c1f465,kenapa saya tidak bisa mengunakan dana cicil lgi,3,netral,1,train
+6934e2338fd9,dana saya tfk bisa topup,3,netral,1,train
+483b7d405302,setiap sya TF ke bank lain kena potongan 3.500 awalnya saja gratis..,3,netral,1,train
+f1b440aaca59,bagus sekali,3,netral,1,train
+145a67c1e4b7,berapa batas limit dana,3,netral,1,train
+d79e9789ad8e,susah,3,netral,1,train
+640735ccf02b,gas terus,3,netral,1,train
+62e7625272c0,dana instab saya belum bisa digunakan kenapa yaa,3,netral,1,train
+1fa5c3dfb306,"Apk nya bagus, tapi knp sihhh saldo gue bisa ilang ga terdeteksi dan ga ada transaksi, benci bgt mana bkn duit gue",3,netral,1,train
+b1e576313cf5,untuk melihat aktivitasnya selalu lelet padaal sinyal kenceng,3,netral,1,train
+a7b90d1bb203,Collab skin pokemon nya bagus tapi di detail transaksi skin nya tidak kelihatan,3,netral,1,train
+bb639352dfb6,nitifikasi pemberitauan yang lambat. dan sekarang ada admin 1500. setiap topup. gak suka aku,3,netral,1,train
+b07d4faf5744,puas banget,3,netral,1,train
+c842a1ac83fa,Dana Bantuan.... pertayaan dengan jawaban lain... paham jawab dengan komputer bukan admin.... dana cicilan sudah ter bayar kenapa ga timbul lagi yang ada tulisan tidak ter sedia.... kalau dasabah bayar lewat dalam waktu 14 hari kerja kemungkinan maklum Bos qu... saya lewat satu hari lupa ga top ap ko langsung layanan dana cicilan tidak ter sedia,3,netral,1,train
+790b093bb5ae,Tolong min apk dana cicil saya tidak tersedia xnomorx trimakasih🙏,3,netral,1,train
+5b2e736205b6,menu DANA CICILNYA AJA gak bisa digunakan padahal ada limit dan saya gak punya tagihan tapi dana cicilnya gak bisa digunakan,3,netral,1,val
+b7f853d83eab,cuku baik,3,netral,1,train
+573feb5424b1,aplikasi dana ok,3,netral,1,train
+f24008a98589,"habis di update kok malah jadi lemot pas proses loading buat liat bukti transaksi nya. biasanya ga pernah lemot gini, aneh amat",3,netral,1,train
+417062e40552,"min. susah banget buka dananya padahal aku cuma tinggal log-in ,ada kode otp dan ak dah isi , sudah benar eh malah kembali ke awal lagi minta lagi sampe disuruh besok lagi masuknya udah 2hari loh",3,netral,1,train
+0e4fb199b721,aplikasi apaaan.pakai kuota gk bisa pakai wifi koneksi mu terputus.setelah di update malah gk jelas.banyak bug tolong pada pihak dana perbaikan secepatnya,3,netral,1,val
+c0659f3f7088,ga bisa ss bukti tf. fitue ss itu penting,3,netral,1,train
+5b83990c037a,knph setalah d apdet gk bisa ke buka lgii awalnya bagus tpi setelah apdet gk bisa kebuka,3,netral,1,val
+6502f50bfb5c,terasa aman buat saldonya belum pernah ilang sepeserpun,3,netral,1,train
+af921e5403d6,DM nya kemana kak,3,netral,1,test
+bf0f1cb3cb3d,kenapa dana cicil saya tergembok atas nama xnamax,3,netral,1,test
+f81bfed40195,dana cicil d bekukan padahal tidak memiliki tagihan,3,netral,1,train
+e29bacad79a1,"Kenapa saldo yg di kirim situs gak masuk""",3,netral,1,train
+1aebd2b6c200,aplikasi ini lumayan bagus tapi tolong ditingkatkan lagi soal keamanan nya soalnya rentan bahaya sekarang jadi tingkatkan keamanan nya ya dan terimakasih atas perhatiannya.,3,netral,1,test
+8a4831e8917c,tolong bukak dana cicil saya dong,3,netral,1,test
+f58fb21572fa,limit kredit kurang,3,netral,1,test
+4459aeab6a52,cek dana cicil kok ngeload data terus.jaringan normal..mohon diperbaiki..device renot 5 pro os 9,3,netral,1,train
+59174f535606,dana memang sangat membantu,3,netral,1,train
+d1811341f8a8,udah 3 bulan lebih kenapa dana cicil saya gak muncul muncul,3,netral,1,val
+50ad1665b2c7,kok aplikasi dana saya sering enggak bisa dibuka ya gmna solusinya,3,netral,1,val
+be3708bd84dd,akun dana saya tidak bisa login setelan menghapus data penyimpanan,3,netral,1,train
+e1ed3afda923,gooooooooooddd....,3,netral,1,train
+8b676146d790,kenapa makin susah beli token listrik,3,netral,1,test
+f02cc27e5fa4,kenapa dana cicil tiba tiba gg bisa dipakai . padahal baru pelunasan eh taunnya malah gg bisa dpakai,3,netral,1,train
+6095e6b21322,"dana udah bagus si cuman, akun dana saya tiba tiba kena dana cicil padahal saya pake aja engga tiba tiba harus d bayar",3,netral,1,train
+d3b9b47dff87,sangat membantu untuk pembayaran lebih praktis,4,positif,2,val
+b0e0e04f10db,sangat simpel saat digunakan,4,positif,2,train
+da06447b283d,"cukup bagus dan cukup memuaskan apk DANA ini , jujur saja saya pengguna lama baru memberi ranting dan ulasan 🙏😁",4,positif,2,val
+976011657407,josjis,4,positif,2,train
+3804159f7035,sangat membantu sejauh ini masih aman dan puas dengan pelayaannnya,4,positif,2,train
+a7f083a04421,sangat 👍👍👍,4,positif,2,train
+e81bd0f08830,mana keamanan gua wok kaga ada,4,positif,2,train
+980471fc77e9,sangat membantu dan cepat,4,positif,2,train
+ba562d629e6a,ini kenapa aplikasinya semakin lama jdi lelet.. tolong perbaiki doonk... masa cuma cek detail transaksi lemot,4,positif,2,train
+69174ee1b8ea,biar bintang yg menentukan,4,positif,2,val
+bac9afb68fa2,sangat mudah dalam bertransaksi dengan apk ini saya sangat puas,4,positif,2,train
+fe4e3012c704,lancar,4,positif,2,train
+34b59b810286,bagaimana cara untuk delete activity?,4,positif,2,train
+f738c9971a8a,bos gmna dgn dana instan masa gx ada limit nya percumah di munculin kalo gx ada limitnya,4,positif,2,train
+2edbf53224e1,mantap lah,4,positif,2,val
+e681c93ed7c6,hinsyaaallah amanah aamin,4,positif,2,test
+41060a59f235,"dana suka keluar sendiri ini solusinya gimana min admin,",4,positif,2,train
+6259f6a32fdc,jos jis,4,positif,2,train
+ccaf8257738b,"Mohon perbaiki database wilayah di aplikasi. Saya mau upgrade ke DANA Premium menggunakan dokumen resmi, tetapi di bagian pengisian alamat, pilihan wilayah ""Bolaang Mongondow Selatan"" (Bolsel) tidak terdaftar di aplikasi DANA. Karena sistem mewajibkan alamat harus persis sesuai dokumen, saya terpaksa memilih wilayah terdekat (Bolmong), dan keesokan harinya pengajuan saya langsung ditolak otomatis oleh sistem karena dianggap tidak sesuai. Tolong segera update database kecamatan/kabupaten di Sulaw",4,positif,2,val
+983cb063f6c8,bagus cuman dana cicilnya ngga bisa di oakai,4,positif,2,train
+db24c7579055,agak lemot,4,positif,2,train
+dd3a68e54d52,cukup mudah berbagi walao sedikit mksh semua kro aplikasi dana,4,positif,2,train
+ecdb5beb2a1a,good,4,positif,2,train
+b7df21a1351f,selama ini nyaman,4,positif,2,val
+91b5c49dd47e,sngt mmbantu,4,positif,2,train
+671e0d29050d,"dana kok jadi banyak penjahatnya ya ?? KL lama nyimpen duit di dana baru 1 harian aja pas mau di pakai kok tiba2 berkurang ?? Uda ngk aman kayanya nih pakai DANA, PARAH LOE DANA ! KOK BISA AKUN QT KEBOBOL ORG ! BENER2 NGK AMAN NIH SEKARANG PAKE DANA !",4,positif,2,train
+38d8683e3c02,sangat berguna buat yg tidak memiliki rekening bang,4,positif,2,train
+1e6479d67f33,lumayan lah,4,positif,2,train
+5b2c7d5908d0,sangat mempermudah,4,positif,2,train
+fa3f503ff596,"alhamdullillah, lancar dlm aplikasinya, utk bertransaksi dan pembelian",4,positif,2,train
+b4787e36909f,"aplikasi Bodh, dungdirekomend menginstal terus bikin memory menyempit",4,positif,2,train
+890114847747,mudah,4,positif,2,test
+58a572c7d779,kirim lewat dana memang debest,4,positif,2,train
+8ca2b1fb9232,buat pelanggan dana apakah pernah kehilangan saldo secara tiba tiba hilang saldo saya barusan hilang 230000 ribu gak tqhu gimana kok bisa,4,positif,2,train
+56b16d81fb00,mantab,4,positif,2,test
+eae153f4dba1,muantapp,4,positif,2,train
+fc36bca2b38c,"sedikit agak susah transaksi transfer dari bank konvensional, mohon ditingkatkan lg pelayanannya",4,positif,2,test
+09b58c3e791a,fitur2 nya bagus kecuali dana instan agak susah kalo mau penarikan.. semoga bisa diperbaiki lagi karna sampai saat ini masih sulit....,4,positif,2,train
+8def405a225c,semoga bisa tambah bagus lg dana 👍,4,positif,2,train
+1f14d63ff1e0,sangat cepat dan simpel....terima kasih.,4,positif,2,train
+b8f30fd58875,amanah,4,positif,2,test
+5b9876b683a1,gercep,4,positif,2,train
+ca27e3c60a21,Dana kadang kada qta tidak jadi,4,positif,2,train
+c15f344afe4e,lebih cepat 🤝,4,positif,2,train
+304b347f7099,"kwnapa fitur simpan kartu blm bisa terus ya udh berhari hari, dan kapan bisa simpan rekening BLU bank untuk pembayaran expres pay ,ko cuma allobank rekening lain kapan",4,positif,2,train
+6e80094f1309,tolong perbaiki soal Dana cicil nya dan lain nya Krena pas buat di pakai error,4,positif,2,train
+26ebe5ce1834,baik sekali,4,positif,2,test
+87b109e8377a,kenapa harus upgrade terus,4,positif,2,train
+7dcf039b68d1,dana salah satu aplikasi e wallet yang ga ribet digunakan dan sangat berguna banget untuk mahasiswa rantau seperti saya akan tetapi jujur agak sedih ini untuk skin dari pokemon universe kenapa tidak permanen saya yaa. udh lama2 nyelesain misinya eh ga permanen sakit bgt kalau bisa permanenin aja yaa skinnyaa semua karena seexcited itu sama misi2nya makanya aku kasih bintang 4😭😭😭,4,positif,2,train
+11591dd0a1f4,saya hampir tiap hari transaksi pake aplikasi dana sudah bertahun2 tapi fitur dana instan saya belum tersedia,4,positif,2,train
+89e29f6a56c5,sangat membantu saya,4,positif,2,val
+7c5b236c4477,dengan aplikasi dana sya sangat terbantu 🙏,4,positif,2,train
+aeaa5cda72a6,cukup puas,4,positif,2,train
+4cbf911c07b1,MAKIN BERAT INI APLIKASI APALAGI SEJAK ADA SKIN DIGIMON..SERING KELUAR SENDIRI DARI APLIKASI .TOLONG DI BENAHI SANGAT MENGGANGGU SAAT MAU TRANSAKSI,4,positif,2,train
+9a8f5ed32d3b,"Halo Tim Customer Care DANA. Saya ingin meminta bantuan terkait akun DANA saya yang sudah berhasil upgrade ke DANA Premium, tetapi beberapa fitur Premium masih belum bisa digunakan, termasuk fitur DANA Bisnis. Status Premium sudah berhasil muncul di akun saya dan sudah lebih dari 2 hari sejak upgrade. Namun, fitur yang saya perlukan masih belum dapat diakses. Mohon bantu periksa status verifikasi akun saya, sinkronisasi status Premium, dan penyebab fitur tersebut belum bisa digunakan.",4,positif,2,test
+194dbfb463cc,"seBatas limit saldo di dana minimal 80 juta dan ada perlindungan berbayar jadi untuk dana yang mengendap ada perlindungan setiap detiknya ketika ada pembobolan dan lain dan bekerjasama dengan berbagai mitra untuk kemudahan transaksi (kredit,bayar,dan lain)dan ada juga fitur trading selain investasi yang bekerjasama dengan mitra trading dan investasi,dan ada juga history transaksi dengan nasabah lain(nama, tanggal,nominal saldo)",4,positif,2,train
+6416d17bdb37,kenapa dana cicil tidak bisa di pakai,4,positif,2,test
+af0790602176,dana makin kesini makin kaya anj gangguan mulu,4,positif,2,train
+40498d8a4476,baguss...,4,positif,2,train
+b01e2167feee,"mau top up aja susah, padahal gw dah nunggu dari lama tapi banyak bet kendala nya, aneh pas hari hari biasa banyak bet stok tapi pas ada event malah habis, gw gak butuh flash sale flash sale, harga biasa juga gapapa gw dah niat mau top up, pernah juga kejadian duitnya udah ke ambil tapi harus nunggu lama hampir 3 jam baru masuk",4,positif,2,val
+86bd985a1789,membantuku saat butuh uang cepat,4,positif,2,val
+7e2efacf98fa,bagus pakai dana,4,positif,2,train
+da95a972d874,knp dana cicil saya dibekukan,4,positif,2,train
+b8fed9d65d1b,Alhamdulillah 🤲 barokah😁😁,4,positif,2,test
+39202833763f,"sebenernya adanya dana ni bagus buat pembelian atau pun menabung jadi gampang, tapi yang saya rasakan pemakaian dana yang udah 3 tahun ini ko sekarang sering banget ada ganguan, seperti tida bisa membuka pembelian pulsa dan data, terus tida bisa membuka bukti transaksi atau aktivitas, sampe sekarang saya tida bisa membuka fitur yang ada di dalam dana saya, seperti pembelian token listrik, pulsa dan lainya tolong segera di perbaiki, demi kenyamanan penguna",4,positif,2,train
+7504a6bb5f60,transaksi cepat dan mudah,4,positif,2,train
+02983d4671db,"Terlalu Susah untuk verifikasi KTP, padahal sudah pas d bingkai",4,positif,2,train
+84549cea15a5,Kalo bisa fitur transfer itu bisa digunakan juga di akun dana yang bukan premium. Kalo nunggu di upgrade dulu ke premium itu susah. Karena kan cuma boleh satu akun yang premium. Jadi tolong developer dipertimbangkan.,4,positif,2,test
+485def473acf,sswww Nama xnamax,4,positif,2,test
+14e7a2544ab1,cukup bagus,4,positif,2,train
+063d65631b20,"next time lebih canggih lg. bs kirim dana ke sesama e wallet lain. misal OVO, Go Pay dll. Pasti malah banyak yg pakai Dana",4,positif,2,train
+9bb869334598,iya aplikasi ini sangat membantu simple dan gx ribet,4,positif,2,train
+215705bac7aa,DANA terbaik😍,5,positif,2,test
+e73ed5a80af7,dana keren,5,positif,2,train
+96e1c2e6e6d2,dana cicil saya kenapa dibekukan.padahal saya sudah bayar,5,positif,2,train
+4100ce84a1f9,keren bro gua kasih stars,5,positif,2,train
+b88ab5d80085,5S : saya sangat suka senang sekali 👍🏼,5,positif,2,train
+61f865926e24,mempermudah pembayaran,5,positif,2,train
+fcf5b5492500,"mantaf, dan bermanfaat",5,positif,2,test
+702118112aff,dana cicil,5,positif,2,val
+014428fae74c,ga ribet praktis,5,positif,2,train
+937cd11fdd4c,sagatt bagus buat kirim uang lebih cepat,5,positif,2,train
+88b91e2b74a8,sukses buat dana,5,positif,2,test
+6fae96552596,mantap pokonya aman,5,positif,2,test
+52a62b883783,mntap,5,positif,2,val
+19ed4c054f95,mudah dan gampang di pake,5,positif,2,train
+7abf69657672,selalu memberikan kemudahan dlm setiap keinginan,5,positif,2,train
+642ad8085a5d,tolong bos dana cicil nya di perbaiki sehingga pinjaman di perbesar sejumlah 500.000 ribu,5,positif,2,val
+4cca22eff038,jos,5,positif,2,val
+fbe08a9e6e26,dana cicil nya jngan di bekukan teruss kpan bisa di gunain nya,5,positif,2,val
+6c67d4668474,"Sangat bagus dan baik, tapi saya ada keluhannya admin knp fitur dana cicil saya tidak bisa di gunakan, padahal sebelum2 nya bisa, dan saya juga sudah melakukan pelunasan dan serta tambahan nya, tapi knp fitur dana cicil saya tidak bisa di gunakan lagi, mohon untuk di bantu, saya kasih bintang 🌟,, karna saya merasa kecewa , dgn apk dana, padahal saya penguna lama dan baik di apk dana, apk dana skrg sudah ga bagus lagi ,, ini knp ya admin sampai skrg dana cicil saya di bekukan, udh 184 hari?",5,positif,2,train
+609c4ec01a64,siang kakak saya ingin menginformasi kan akun dana suamiku yg sudah meninggal.. bagaimana caranya untuk menghilangkan verifikasi wajah suamiku yg ada didananya,5,positif,2,train
+42f1bd5a5b1d,nice,5,positif,2,val
+152776c694e0,bagus sangat membantu untuk melakukan pembayaran secara online,5,positif,2,test
+1a490392993d,"SELAMAT MALAM ADMIN DANA, SAYA PUNYA KELUHAN, KTP SAYA HILANG DAN NOMOR LAMA SAYA JUGA SUDAH LUPA, SAYA MAU UPGRADE DANA SAYA AGAR MENJADI PREMIUM DENGAN NOMOR HP YG BARU, TAPI SAYA SUDAH TIDAK MEMILIKI KTP DAN NOMOR LAMA SAYA EMMM😢😢😢",5,positif,2,test
+44c243e48c2b,good 👍,5,positif,2,train
+b7be9c24c914,seru,5,positif,2,train
+f93d294d82e7,kenapa dana ngak bisa di buka padahal mau ngambil uang kiriman orang,5,positif,2,train
+82742afc2793,sangat memudahkan saya terima kasih dana...,5,positif,2,train
+cd58b894efa5,baikk,5,positif,2,train
+9f5ca29191c0,sering lemod,5,positif,2,train
+93d80aaf6f37,puas banget pakai aplikasi dana inu,5,positif,2,train
+d3e28a1f37d4,terima kasih saya suka bngt,5,positif,2,test
+c984cc1326f7,aplikasi dana dihp saya nggak mau dibuka apa masalahnya,5,positif,2,train
+f0f2e24779a3,cepat dan tepat,5,positif,2,train
+055aa2c31392,terimakasih kepada time dana yang paling keren dan mempertahankan dan selalu lancar,5,positif,2,train
+88336a6216c2,bagus banget,5,positif,2,train
+bf91ad977c23,Apk dana memang mantap,5,positif,2,train
+26ff2b23f2e8,membantu,5,positif,2,train
+e44c9dcd5783,bagus dan proses cepat..sangat membantu.dan aman,5,positif,2,val
+7f243724e1bc,sangatlah bagus,5,positif,2,test
+6b86297a3629,mohon bantuanya.misalkan ferivikasi wajah.memakai wajah anak nya apa bisa.karna dana ini punya saya pribadi sol daftar dana ini melaui foto ktp kk dan ferivikasi wajah orang tua saya.mohon solusinya,5,positif,2,train
+5f293bdb9f6e,keren dan transaksi cepat.rekomendasi banget,5,positif,2,train
+e0b962dad77c,Dana sakarang sering kali ada gangguan.sistem sedeng sibuk,5,positif,2,train
+6eb47cd5a3ac,saya sangat suka,5,positif,2,train
+1a123ca7d986,bagus dah juga terpercaya,5,positif,2,train
+ee55185957b6,the best,5,positif,2,train
+a4ca0b4c1f5d,mudahhan dipergunakan untuk menolong Agama Allah swt,5,positif,2,train
+bb44defd8f07,oke aja sih,5,positif,2,train
+e349c904ede5,memuaskan,5,positif,2,train
+890aecfeb47f,mantul ...mantap betul,5,positif,2,test
+24e89e7cf5cd,"sangat mudah dan murah untuk transaksi, transfer ataupun belanja",5,positif,2,train
+fb02c3f50050,mudah gampang dan cepet,5,positif,2,train
+42a1478eb4d9,wahh terimakasih min sekarang aplikasinya sudah berjalan normal berkat saran mimin,5,positif,2,train
+98ea4df650c1,"sangat membantu tapi aku #trauma setelah uangku dirampok(hilang) +37ribu tanpa ku transaksi apapun dan apl Dana ga bisa kasih solusi, hanya ngeluh lapor dijawab oleh #CSDana yg ngomong macam ngomong sama #robotbodoh jadi dg adanya promosi simpan uang di #Dana pun beli #emas meski tdk banyak, aku ketar ketir juga, intinya takut dirampok tanpa aku transaksi apapun",5,positif,2,val
+a63a72e0b201,"tolong lah aktif kan dana cicil saya, saya uda banyak kali top tapi belum bisa gunakan dana cicil",5,positif,2,train
+09931c96c84b,mantap dan josss,5,positif,2,train
+24d0af2e1e5c,App Simpan uang mantap,5,positif,2,train
+267fc817e3d5,dana cicil saya belum tersedia terus ..sudah menunggu 60 hari lebih 🤦Tolong dong muculkan aktivisa,5,positif,2,train
+4db79268a7d4,Alhamdulillah mudah2an fozitip dikabulkan allah swt keuangan dan rejeki yang halal berokah Aaminnn,5,positif,2,val
+20cb6890aa36,"mantul, satset",5,positif,2,train
+51c7e53785b4,mantap appk dana,5,positif,2,train
+9f92983d5cd4,sangat puas sekali,5,positif,2,train
+96d2ad10e9d8,"Dana Tetap yang Terbaik, Selalu Sukses, Tetap Jaya",5,positif,2,train
+33776aa6ec0a,iya banggus,5,positif,2,train
+57406752f980,"Ok,mantap,mudah,cepat, terpercaya",5,positif,2,train
+eeef00f42e5b,mudah banget,5,positif,2,val

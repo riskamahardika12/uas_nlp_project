@@ -1,0 +1,10 @@
+kandidat,kamus,bobot,val_macro_f1
+v1,False,0,0.4907
+data,False,1,0.4923
+data,False,2,0.482
+data,False,3,0.482
+data,False,5,0.4716
+data+kamus,True,1,0.4923
+data+kamus,True,2,0.4835
+data+kamus,True,3,0.4835
+data+kamus,True,5,0.492

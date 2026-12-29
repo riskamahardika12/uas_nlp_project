@@ -59,6 +59,7 @@ Validasi manual label: 100 ulasan dilabeli peneliti, cocok dengan label bintang 
 | `app.py` | Aplikasi Streamlit: input, validasi, prediksi, log, umpan balik |
 | `prediksi.py` | Satu prediksi dari terminal |
 | `bukti_evaluasi.py` | Menghitung ulang dan mencetak skor regresi logistik dan LinearSVC |
+| `gambar_confusion_matrix.py` | Membuat gambar confusion matrix v1 dan v2 di `results/` |
 | `anotasi.py` | Alat bantu validasi manual |
 | `src/nlp_utils.py` | Preprocessing bersama (fungsi UTS + perbaikan UAS) |
 | `src/inferensi.py` | Pemuatan model, validasi input, inferensi, log anonim |
